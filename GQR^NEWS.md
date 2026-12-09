@@ -2,6 +2,237 @@
 
 ## https://qge-transport-studio.refreshingchord16.chatgpt.site/gqr91 ##
 
+9 December 2026 — From scientific reconstruction to GQE Ltd
+
+Programme update: 11 November–9 December 2026
+
+The past month has brought substantial developments across the Quantum Geometry Engine (GQE) and Gated Quantum Resonator (GQR) programme, including new scientific publications, mathematical corrections, the establishment of GQE Ltd, international patent activity and the launch of GQE Studio.
+
+The programme is increasingly focused on developing tools that augment established mathematics, computational chemistry, enzymology, materials science, computer science and quantum physics.
+
+---
+
+GQR95 — when greater spatial detail does not improve transport
+
+19 November 2026
+
+Spatial coupling geometry and extraction time in open quantum networks
+
+GQR95 introduces a controlled computational benchmark examining how the strength and spatial arrangement of interactions influence excitation transport.
+
+In a specified six-site network, a distance-only reference is compared with models incorporating dipole orientations, direction-dependent dielectric screening and hopping phases.
+
+At matched total coupling strength, the three spatially detailed models exhibit extraction times approximately 2.1, 6.3 and 6.7 times longer than the reference.
+
+None of the 64 sampled dipole-orientation configurations improves upon the reference at the specified dephasing rate.
+
+The negative result is scientifically useful: adding geometric complexity does not necessarily improve transport.
+
+The contribution is a reproducible comparative methodology, rather than a universal ranking of molecular geometries or a demonstration of quantum advantage.
+
+"Read GQR95" (https://doi.org/10.5281/zenodo.24365802)
+
+---
+
+GQR89 — further exact transport mathematics
+
+21 November 2026
+
+Further analytical work has examined the dependence of the optimal dephasing rate on bridge loss and energetic detuning.
+
+Within the resonant lossy-bridge model, the optimum is independent of bridge loss.
+
+Introducing detuning changes this relationship. For equal couplings, increasing bridge loss shifts the optimum towards lower dephasing.
+
+The result has been checked through algebraic and numerical calculations within the specified model.
+
+This provides a more precise transport prediction while further distinguishing model-specific mathematical results from earlier universal-law interpretations.
+
+"Read GQR89 / JCP1" (https://doi.org/10.5281/zenodo.22304666)
+
+---
+
+GQR66 — the Riemann hypothesis and a changing mathematical frontier
+
+21 November–9 December 2026
+
+The announcement on 20 November 2026 of a Lean-formalised proof of the Riemann hypothesis by Levent Alpöge, working with Claude, represents an extraordinary development in AI-assisted mathematics.
+
+The Clay Mathematics Institute's statement of 4 December recognises the historic significance of the announcement, while emphasising the continuing importance of rigorous human understanding and mathematical evaluation.
+
+GQR66's original April 2026 documents explicitly presented an exploratory selection-theoretic perspective, rather than a proof.
+
+A supplementary mathematical audit has now been added to the Zenodo record. Explicit counterexamples establish that the original mode-selection rule cannot independently supply the necessary arithmetic correspondence or growth bound.
+
+All six original documents are retained unchanged, together with the additional mathematical enquiry and verification code.
+
+The work now serves primarily as a historical and educational investigation of spectral selection and arithmetic constraints.
+
+- "Updated GQR66 record" (https://doi.org/10.5281/zenodo.25018817)
+- "Clay Mathematics Institute statement" (https://www.claymath.org/news/millennium-prize-problems-update/)
+
+---
+
+Materials for Quantum Technology
+
+24 November 2026 — Institute of Physics, London
+
+The programme continues to benefit from engagement with experimental physicists, materials scientists and quantum engineers.
+
+The November IOP meeting provided valuable scientific context for prospective applications of geometry-based modelling, particularly in quantum materials, photonics, spectroscopy and integrated quantum technologies.
+
+Academic and industrial collaboration enquiries continue, with particular emphasis on independently testable research questions and appropriate experimental benchmarks.
+
+These discussions do not constitute established partnerships or institutional endorsements.
+
+---
+
+GQR XI and XII — reconstructing the original foundations
+
+December 2026
+
+Two foundational manuscripts have undergone substantial corrective reconstruction.
+
+GQR XI — Gated Quantum Resonator Framework for Self-Organizing Catalytic Reaction Networks
+
+The revised article returns to the original biological questions of antibody diversification, germinal-centre selection, catalytic networks and feedback.
+
+It distinguishes established biological mechanisms, classical dynamical analogies and explicitly quantum models.
+
+The revision also acknowledges Kron's historical electrical representations of wave mechanics and molecular vibrations as relevant prior work.
+
+The corrective ChemRxiv v3 manuscript has been submitted and awaits confirmation of publication.
+
+GQR XII — Geometry, Information and Catalysis
+
+A reconstructed fourth revision is now available on Zenodo.
+
+The article distinguishes potential-energy Hessians, intrinsic geometry, quantum-state geometry and physical coupling.
+
+Its surviving scientific question is whether explicitly defined geometric descriptors can improve predictions of charge transfer, proton transfer and other physical processes relative to established computational approaches.
+
+An accompanying arithmetic audit identified discrepancies in 30 of 34 historical catalyst scores. Neither the original nor recalculated scores constitutes measured catalytic efficiency.
+
+The earlier universal Shield Law, economic, environmental and fusion projections are withdrawn. The historical documents remain available for provenance.
+
+"Read GQR XII v4" (https://doi.org/10.5281/zenodo.25013053)
+
+---
+
+OperA — mathematical audit and reconstruction of quantum-channel theory
+
+9 December 2026
+
+The Operational Admissibility programme has undergone a substantial mathematical audit.
+
+Its central question remains: how far is a physical quantum channel from independently implementable product dynamics, and how does that distance behave under noise and composition?
+
+Manuscript| Current status
+GQR47 / OperA I| "Corrective v5 published" (https://doi.org/10.5281/zenodo.25017358)
+GQR50 / OperA II| "Corrective v5 published" (https://doi.org/10.5281/zenodo.25017575)
+GQR51 / OperA III| Corrective revision prepared; publication confirmation pending
+OperA IV| Preliminary analytical manuscript under development
+
+OperA I — exact mathematics replaces empirical calibration
+
+A Choi-matrix decomposition establishes an exact diamond-distance expression for the physically matched depolarizing comparator.
+
+An explicit counterexample demonstrates that the matched comparator need not minimize the distance over the restricted product-depolarizing family.
+
+The revision separates restricted comparator distances from the distance to the complete product-channel set.
+
+OperA II — correcting the resource theory
+
+Faithfulness, local-processing monotonicity and compositional subadditivity survive.
+
+The earlier universal squared contraction law does not. Rigorous replacement bounds distinguish globally trace-annihilating maps from differences having both output partial traces zero.
+
+The ancillary-system proof for qubits is repaired, the convex-relaxation inequality corrected and the higher-dimensional Hamiltonian example reconstructed.
+
+OperA III — dissipative persistence
+
+The single-qubit amplitude-damping coefficient survives.
+
+The earlier universal bipartite contraction law is disproved by explicit counterexamples.
+
+The corrected analysis establishes a sharp worst-case asymptotic persistence timescale of twice the longer local relaxation time under independent terminal amplitude damping.
+
+The faster product contraction factor remains valid under additional output-marginal constraints.
+
+OperA IV — spectral equivalence versus operational equivalence
+
+The developing fourth manuscript investigates the distinction between spectral and operational properties of composite quantum channels.
+
+The work is partly stimulated by the February 2026 paper of Aponte and Rosas concerning preservation of spectral property (ωπ).
+
+"Mathematical reference" (https://doi.org/10.3390/math14040593)
+
+Explicit examples demonstrate that identical channel spectra do not necessarily imply identical distances from independent product dynamics.
+
+Scientific priority and relationships to established quantum-information theory remain under investigation.
+
+The original OperA APS submissions did not proceed to external peer review. The December revisions supersede incompatible historical claims, particularly those in the GQR50 news entry of 6 May 2026.
+
+---
+
+GQE Ltd — from scientific research towards engineering
+
+GQE Ltd has been established in the United Kingdom to develop the scientific and commercial opportunities emerging from the programme.
+
+Its intended role is to augment existing disciplines:
+
+- Mathematics and scientific computing.
+- Computer science and computational optimisation.
+- Computational quantum chemistry, enzymology and catalysis.
+- Materials science and nanotechnology.
+- Quantum physics and engineering.
+
+GQE is intended to complement established scientific software, experimental methodologies and engineering architectures rather than replace them.
+
+Intellectual property
+
+A portfolio of UK patent applications is pending, and international protection is being pursued through the Patent Cooperation Treaty.
+
+Patent applications do not constitute granted patents, scientific validation or established commercial value.
+
+Technical disclosures will continue to be managed in accordance with applicable confidentiality, patent and export-control requirements.
+
+Co-founder recruitment and scientific collaboration
+
+GQE Ltd is actively seeking a commercial co-founder with complementary expertise in business development, intellectual property, venture finance, scientific partnerships and technology commercialisation.
+
+The programme also welcomes collaboration with mathematicians, computational chemists, physicists, spectroscopists and scientific software engineers.
+
+Independent mathematical scrutiny is especially encouraged.
+
+These opportunities are invitations to discuss collaboration and potential roles, rather than guarantees of funded employment.
+
+GQE Studio — an interactive scientific publishing environment
+
+GQE Studio has been launched.
+
+"Visit GQE Studio" (https://qge-transport-studio.refreshingchord16.chatgpt.site/)
+
+The Studio brings together interactive models, scientific explanations, mathematical investigations, educational resources, visual art and music.
+
+It represents an experiment in making computational research more accessible and inspectable than static manuscripts alone.
+
+Interactive demonstrations are distinguished from peer-reviewed research, experimentally validated results and protected intellectual property.
+
+Programme direction
+
+The immediate priorities are independent verification, improved mathematical rigour, reproducibility, experimental collaboration and the development of useful tools for existing scientific disciplines.
+
+Generative AI has played a substantial role in the programme's development and subsequent audits. Its contributions include mathematical derivation, programming, literature exploration, verification and manuscript preparation.
+
+AI-assisted verification does not replace independent scientific review.
+
+The historical archive is retained, with subsequent corrections taking precedence where interpretations conflict.
+
+"Programme Index" (https://github.com/jamessutton600613-png/GQR/blob/main/Programme_Index.md) · "ORCID" (https://orcid.org/0009-0004-9189-6099) · "GitHub Issues and scientific feedback" (https://github.com/jamessutton600613-png/GQR/issues)
+
+---
+
 ## 10 November 2026 — GQR19 v3: from reactions to biological machinery
 
 **GQR19 is now available as Zenodo v3, containing manuscript revision 1.14:**
