@@ -1,5 +1,7 @@
 # News / Updates
 
+Congratulations, you've created the first discussion in jamessutton600613-png/GQR! under 'discussions' tab above.
+
 ## https://qge-transport-studio.refreshingchord16.chatgpt.site/gqr91 ##
 
 9 December 2026 — From scientific reconstruction to GQE Ltd
