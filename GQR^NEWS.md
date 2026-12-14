@@ -29,6 +29,12 @@ The revised [Programme Index](Programme_Index.md) records the publication/versio
 
 ---
 
+## 14 December 2026 — Scientific correction progress register
+
+A [new audit and upversion progress register](docs/audit-progress.md) reconciles the 24 November programme review (991 compiled manuscript pages, later-work lineage and selected Studio checks) with the December publication evidence. It identifies completed corrections and still-open mathematical, provenance and validation tasks. The original audit is not a peer review of every manuscript; the register does not distribute restricted or unpublished source material.
+
+---
+
 ## Earlier news
 
 [GQE Studio: GQR91](https://qge-transport-studio.refreshingchord16.chatgpt.site/gqr91)

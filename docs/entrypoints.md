@@ -2,7 +2,7 @@
 
 *Reading guide · 14 December 2026*
 
-[Repository home](../README.md) · [Complete programme index](../Programme_Index.md) · [News and corrections](../GQR%5ENEWS.md)
+[Repository home](../README.md) · [Complete programme index](../Programme_Index.md) · [News and corrections](../GQR%5ENEWS.md) · [Audit and upversion progress](audit-progress.md)
 
 Start with the current work appropriate to your question rather than reading the historical sequence as a chain of proofs.
 

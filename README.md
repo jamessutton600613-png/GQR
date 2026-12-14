@@ -12,6 +12,7 @@ This repository is a public research navigation and documentation hub. The DOI-l
 |---|---|
 | [Programme Index](Programme_Index.md) | Complete numbered programme, current corrections, archival identities and recorded DOI version history |
 | [News and corrections](GQR%5ENEWS.md) | Chronological updates; newest corrections take precedence over historical announcements |
+| [Audit and upversion progress](docs/audit-progress.md) | November review findings, completed corrections, unresolved mathematical errors and publication priorities |
 | [Reading guide](docs/entrypoints.md) | Suggested routes by scientific interest |
 | [Concepts](CONCEPTS.md) | Current conceptual vocabulary and limits of mechanical analogies |
 | [Methods](METHODS.md) | Modelling, controls and historical methodological development |
@@ -44,6 +45,8 @@ These are complementary results, not independent experimental validations of a u
 The programme also includes the pre-GQR archive, the Germinal Centre / GC-arc research programme, graphene and cuprate investigations, mathematical studies and collider-data analyses. See the [complete index](Programme_Index.md) for their roles and version history.
 
 ## Scientific status and corrections
+
+The [audit and upversion progress register](docs/audit-progress.md) reconciles the 24 November programme review with subsequent corrective releases. It distinguishes published amendments, partial checks, prepared work and unresolved problems.
 
 - The programme is work in progress; repository deposits and AI-assisted checks are not substitutes for independent peer review.
 - GQR14's computational results are withdrawn. The [GQR14 critical edition](https://doi.org/10.5281/zenodo.23341646) and [GQR15 correction](https://doi.org/10.5281/zenodo.23342872) document the audit.

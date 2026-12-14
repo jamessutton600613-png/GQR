@@ -14,6 +14,7 @@ The [Programme Index](../Programme_Index.md) is the canonical public navigation 
 |---|---|
 | [README.md](../README.md) | Current front page |
 | [Programme_Index.md](../Programme_Index.md) | Current programme and recorded version history |
+| [audit-progress.md](audit-progress.md) | Scientific correction queue, publication status and November review reconciliation |
 | [GQR News](../GQR%5ENEWS.md) | Dated announcements and corrections; historical claims may be superseded |
 | [CONCEPTS.md](../CONCEPTS.md), [METHODS.md](../METHODS.md) | Orientation and modelling methods, with historical sections identified |
 | [Field_Convergence.md](../Field_Convergence.md) | Literature context and author commentary, not a validation ledger |
@@ -32,6 +33,7 @@ The public repository does not contain a complete implementation or all source d
 
 - Keep `Programme_Index.md` at its existing path, because deposited papers link to it.
 - Add new publications and corrected versions to that index first, with provenance and exact DOIs. Update the machine-readable index alongside it.
+- Update the [audit and upversion register](audit-progress.md) when a corrective manuscript is prepared, checked or deposited. Record the exact DOI and remaining evidence requirements.
 - Put new announcements at the top of the news page, and distinguish announced, published, corrected, restricted and unverified statuses.
 - Preserve historical manuscript and notebook variants. Do not silently overwrite scientific source material or substitute a renamed reading copy for a byte-identical original.
 - Label archival statistics with their scope and date where known. Never infer scientific validity from views, downloads or a DOI.
