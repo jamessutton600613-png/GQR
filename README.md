@@ -25,7 +25,7 @@ This repository is a public research navigation and documentation hub. The DOI-l
 
 Corrective editions and related reassessments are recorded for GQR12, 14–17, 19–21, 47, 49, 50, 66, 88 and 92. GQR11, 18 and 51 have remaining publication, identity or correction questions. Publication does not establish experimental validation; GQR92's negative result also requires corresponding amendments to earlier Fe–S papers.
 
-**Known unresolved mathematical defects** include the GQR36 dephasing generator, GQR55 cycle-spectrum argument, GQR75–76 closed-loop integral, GQR73 planar helicity, GQR82 eigenvalues, GQR67 asymmetry bound and GQR71 ranking functions. Independent structural and collider source-provenance work also remains. The register identifies the specific findings and next actions rather than treating all older manuscripts as equally validated.
+**Update:** [GQR36 v3](https://doi.org/10.5281/zenodo.25206211) is now published with a trace-preserving generator and two verification archives. **Known unresolved mathematical defects** include the GQR55 cycle-spectrum argument, GQR75–76 closed-loop integral, GQR73 planar helicity, GQR82 eigenvalues, GQR67 asymmetry bound and GQR71 ranking functions. Independent structural and collider source-provenance work also remains. The register identifies the specific findings and next actions rather than treating all older manuscripts as equally validated.
 
 ## Current mathematical framework
 
@@ -44,7 +44,7 @@ These are complementary results, not independent experimental validations of a u
 | Strand | Selected reading |
 |---|---|
 | Biological machinery and enzymology | [GQR19 reconstruction](https://doi.org/10.5281/zenodo.24114813), [GQR XII corrective edition](https://doi.org/10.5281/zenodo.25013053), [Fe–S prospective audit, GQR92](https://doi.org/10.5281/zenodo.23102000), [FMO modelling, GQR94](https://doi.org/10.5281/zenodo.23327303) |
-| Geometry and ordered transport | [GQR36](https://doi.org/10.5281/zenodo.18307968), [GQR55](https://doi.org/10.5281/zenodo.18917526), [GQR57](https://doi.org/10.5281/zenodo.19120331) |
+| Geometry and ordered transport | [GQR36 corrective v3](https://doi.org/10.5281/zenodo.25206211), [GQR55](https://doi.org/10.5281/zenodo.18917526), [GQR57](https://doi.org/10.5281/zenodo.19120331) |
 | Quantum memory and recurrence | [GQR53](https://doi.org/10.5281/zenodo.18877774), [GQR59](https://doi.org/10.5281/zenodo.19370496), [GQR67](https://doi.org/10.5281/zenodo.19643941), [GQR72](https://doi.org/10.5281/zenodo.19893503) |
 | Operational admissibility | [OperA I corrective v5](https://doi.org/10.5281/zenodo.25017358), [OperA II corrective v5](https://doi.org/10.5281/zenodo.25017575), [GQR51 / OperA III family](https://doi.org/10.5281/zenodo.18751738) (precise corrected version still to reconcile) |
 | Survivor Motifs | [GQR84 / SM3](https://doi.org/10.5281/zenodo.20541218), [GQR88 numerical audit](https://doi.org/10.5281/zenodo.23306261) |

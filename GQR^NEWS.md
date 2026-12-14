@@ -2,6 +2,12 @@
 
 [Programme Index](Programme_Index.md) · [Repository home](README.md) · [GQE Studio](https://qge-transport-studio.refreshingchord16.chatgpt.site/)
 
+## 14 December 2026 — GQR36 corrected and published
+
+[GQR36 v3](https://doi.org/10.5281/zenodo.25206211) repairs the full-space dephasing generator while retaining the coherent and classical handoff results and the selected dephased terminal occupation. The corrective PDF and both reproducibility ZIPs are present in the published record shown by the author. Section 7 records the withdrawn and narrowed claims. Separate AI-assisted benchmark reproduction is limited to specified parameter points; the original notebooks and downstream applications have not all been rerun. This is a corrective preprint, not independent peer review.
+
+---
+
 ## 14 December 2026 — Scientific audit progress report: what has been repaired and what remains
 
 The GQR programme is undergoing a systematic correction of its earlier scientific claims, not simply a revision of its presentation. The 24 November review examined 991 compiled manuscript pages across Acts III–VI, alongside corrected foundations, later works and selected Studio calculations. It identified explicit mathematical errors, circular definitions, source-provenance problems and limitations of physical interpretation. Some results survived within narrower assumptions.

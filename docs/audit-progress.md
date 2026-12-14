@@ -14,6 +14,8 @@ The audit identified both positive, limited results and explicit defects. A corr
 
 ## Corrections, reconstructions and reassessments already located
 
+**14 December follow-up:** GQR36 v3 is now published. The corrective PDF, primary reproducibility ZIP and separate Claude benchmark ZIP are present in the author's publication screenshot. The repair preserves the forward endpoint while restoring trace preservation. Claude's script checks specified benchmark points from the printed equations, not the full sweep, Choi tests or model validity. See [v3](https://doi.org/10.5281/zenodo.25206211).
+
 | Work | Progress | Correction or change | Remaining action / record |
 | --- | --- | --- | --- |
 | GQR11 | Reported corrective release | Corrective v3 separates biological feedback, driven dynamics and quantum models, and acknowledges Kron. | [Reported ChemRxiv v3](https://doi.org/10.26434/chemrxiv-2025-dccdw/v3). Confirm publication and affiliation metadata. |
@@ -55,7 +57,7 @@ The following notes summarize the November review's findings and later evidence 
 | GQR30 | Interpretation | Balanced quantum-eraser marginal reproduces; localisation mechanism is an interpretation. | Partial — teaching calculation checked. | Preserve the standard result; qualify physical interpretation and separate new diffraction work. |
 | GQR31–34A | Scope and physical validation | Finite-capacity, interference and geometry-time analogies do not establish a common molecular or biological mechanism. | Open for model-specific tests. | Specify instability, measurable response and independent comparisons; preserve mathematical definitions. |
 | GQR35 / GC-arc9 | Model scope | Finite graph reachability example is meaningful; path count does not determine transition rates. | Limited check complete. | Keep the finite graph interpretation distinct from biological predictions. |
-| GQR36 | HIGH — generator correction | Printed full-space dephasing term loses trace outside the active pair. The coherent two-gate order result survives. | Counterexample and corrected form checked; upversion not verified. | Correct the dissipator and rerun trace, positivity and endpoint controls; narrow static-comparator exclusion. |
+| GQR36 | Mathematical repair published | Full-space dephasing previously depleted spectator population; corrected GKSL model preserves trace and original selected endpoint. | Published v3 on 14 December, with code and separate Claude benchmark package. | [Corrective v3](https://doi.org/10.5281/zenodo.25206211). Original notebooks and downstream applications not comprehensively replayed; independent expert review remains open. |
 | GQR37–39 | Transport / scope | Affine source contribution and preparation/readout phase matter; claimed universal ceilings or physical Dirac-fluid interpretation require further inputs. | Open; selected checks in review. | Reconcile affine evolution, matched order controls and exact figure inputs. |
 | GQR40–41 | Readout and conservation | Dispersion statistic can miss different traces and depends on dwell times; source-family diagnostics reveal flux and rectification issues. | Open; source-to-figure mapping provisional. | Correct clock-invariance language and distinguish signed currents, storage and rectified accumulations. |
 | GQR42 | HIGH — order counterexample | Integrated edge-exposure score erases an order swap at matched doses; route ranking alone is not evidence for order selection. | Open; independent calculation in Act IV review. | Repair the ordering claim and test matched doses, sink normalization and time-resolved dynamics. |
@@ -93,12 +95,12 @@ The following notes summarize the November review's findings and later evidence 
 
 ## Recommended next upversion sequence
 
-The November audit's original priorities remain: repair GQR36's full-state dephasing; recover independent Act III curvature inputs and Act VI collider figure provenance; correct channel-distance, spectral and closed-loop claims; separate numerical outputs and archival transcription from measurements. December's corrected OperA and fusion papers materially reduce the outstanding workload.
+The November audit's original priorities remain: propagate GQR36's published full-state dephasing repair; recover independent Act III curvature inputs and Act VI collider figure provenance; correct channel-distance, spectral and closed-loop claims; separate numerical outputs and archival transcription from measurements. December's corrected OperA and fusion papers materially reduce the outstanding workload.
 
 A practical sequence for the next campaign:
 
 1. **Close publication reconciliation:** confirm XI v3 affiliation/public record, XII v4.1 package, GQR51 exact corrective DOI and the remaining GQR18 numbering/edition questions.
-2. **Repair finite mathematical errors first:** GQR36, GQR55, GQR67, GQR71, GQR73, GQR75–76 and GQR82. GQR25, GQR26, GQR42 and GQR48 also need bounded mathematical corrections.
+2. **Repair finite mathematical errors first:** GQR55, GQR67, GQR71, GQR73, GQR75–76 and GQR82 (GQR36 v3 now published). GQR25, GQR26, GQR42 and GQR48 also need bounded mathematical corrections.
 3. **Recover source provenance:** GQR22–24, GQR27–29, GQR40–41, GQR61–62/70 and GQR85. Prioritize exact figure-to-input matching before revising mechanistic conclusions.
 4. **Propagate corrected interpretations:** GQR4–5 and 8–9; GQR23/85; GQR24/83 in light of GQR92; GQR77–84 in light of GQR88. Make cross-links in both directions where appropriate.
 5. **Retain and independently verify the bounded results:** GQR86, 89–91 and the carefully scoped computational benchmarks. Avoid treating a new upversion or a Studio chapter as physical validation.
