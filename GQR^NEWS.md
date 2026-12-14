@@ -2,6 +2,75 @@
 
 [Programme Index](Programme_Index.md) · [Repository home](README.md) · [GQE Studio](https://qge-transport-studio.refreshingchord16.chatgpt.site/)
 
+## 14 December 2026 — Scientific audit progress report: what has been repaired and what remains
+
+The GQR programme is undergoing a systematic correction of its earlier scientific claims, not simply a revision of its presentation. The 24 November review examined 991 compiled manuscript pages across Acts III–VI, alongside corrected foundations, later works and selected Studio calculations. It identified explicit mathematical errors, circular definitions, source-provenance problems and limitations of physical interpretation. Some results survived within narrower assumptions.
+
+This report brings those findings together with the subsequent corrective publications. **A correction published is not the same as independent validation of the physical model.** The [detailed audit and upversion register](docs/audit-progress.md) records the individual findings, remaining tasks and version links.
+
+### Repairs published or recorded
+
+| Work | What has been repaired or reassessed |
+| --- | --- |
+| [GQR12 v4](https://doi.org/10.5281/zenodo.25013053) | Separates geometric descriptors, Hessians and physical coupling; corrects the historical catalyst-score arithmetic and withdraws unsupported universal-law and performance claims. |
+| [GQR14](https://doi.org/10.5281/zenodo.23341646) and [GQR15](https://doi.org/10.5281/zenodo.23342872) | The original computational 8F4I proof is withdrawn: the resonance peak was imposed and the selected structural coordinate was incorrect. Standard, conditional mathematics is distinguished from the unsupported molecular derivation. |
+| [GQR16](https://doi.org/10.5281/zenodo.23984591) and [GQR17](https://doi.org/10.5281/zenodo.23984062) | Reconstructed as explicit models of quantum flow, coupled-coordinate dynamics and coordinated modulation. Agreement in a mean trajectory is distinguished from full-state agreement; loss, dephasing and reset are treated separately. Earlier gravitational and spatial-chirality interpretations are not established by these models. |
+| [GQR19](https://doi.org/10.5281/zenodo.24114813) | Reconstructed as a perspective on biological machinery, throughput and clearance, replacing the unsupported universal Shield and whole-thylakoid phase-locking claims. |
+| [GQR20 v2](https://doi.org/10.5281/zenodo.25199161) and [GQR21 v2](https://doi.org/10.5281/zenodo.25200277) | Fusion-waveguide and smart-wall concepts narrowed to explicit questions about dynamics, monitoring and uncertainty. Unsupported stability and reactor-performance claims withdrawn. Both deposited 14 December. |
+| [GQR47 / OperA I](https://doi.org/10.5281/zenodo.25017358) and [GQR50 / OperA II](https://doi.org/10.5281/zenodo.25017575) | Corrective v5 editions address the matched-comparator minimizer, restricted versus full product-channel distance, convex relaxation and the universal contraction claim. |
+| [GQR49 v3](https://doi.org/10.5281/zenodo.25197641) | Counterexamples disprove the general identification of Hessian degeneracy with collapse and well-conditioned curvature with safety. Risk is a normalized empirical index, not a universal stability law. Deposited and files reconciled 14 December. |
+| [GQR66](https://doi.org/10.5281/zenodo.25018817) | Supplementary audit establishes limitations of the proposed spectral-selection approach. The necessary arithmetic correspondence and growth bound are not supplied; this is not a proof of the Riemann hypothesis. |
+| [GQR88](https://doi.org/10.5281/zenodo.23306261) | Numerical audit separates conditional occupancy, absolute survival and extracted-mask topology; unsupported memory-driven interpretation withdrawn for the tested model. |
+| [GQR92](https://doi.org/10.5281/zenodo.23102000) | Prospective Fe–S test did not reproduce the historical catalytic-state ordering. This is a related negative reassessment, not yet a correction to the older GQR24 and GQR83 deposited texts. |
+
+### Corrections in progress or awaiting record confirmation
+
+| Work | Remaining task |
+| --- | --- |
+| GQR11 | Corrective ChemRxiv v3 reported public; confirm publication identity and affiliation correction. |
+| GQR12 | v4 is recorded; verify the subsequent v4.1 manuscript and companion deposit. |
+| GQR14 | Confirm availability of the promised source archive; propagate the withdrawal to dependent articles. |
+| GQR18 | Field-agnostic original, fusion-tiling paper and September network study identified separately. Definitive numbering and article-specific correction remain open. |
+| GQR51 / OperA III | Corrective PDF dated 9 December located; universal bipartite contraction claim revised. Confirm the precise public version DOI and associated files. |
+
+### Specific mathematical errors still requiring corrective editions
+
+These findings are priorities because they concern the equations or deductions themselves, rather than merely the absence of new experiments.
+
+| Article | Problem identified by the audit | Required repair |
+| --- | --- | --- |
+| GQR36 | Printed full-space dephasing term loses trace outside the active pair. | Correct the generator and repeat trace, positivity and endpoint checks. The coherent two-gate ordering result survives. |
+| GQR55 | Reversing two invertible evolution steps does not change the cycle eigenvalue spectrum. | Correct the quasienergy argument; distinguish probe-dependent response and folded representations from a change in spectrum. |
+| GQR75–76 | The closed Euclidean integral of X·dX is zero; the later paper inherits the affected claim. | Replace the invalid hysteresis measure and state the conditions required for the penalty-ordering argument. |
+| GQR73 | The literal helicity observable vanishes for the stated planar current. | Define an appropriate handedness observable and repeat mirror and drive-reversal controls. |
+| GQR82 / SM1 | The displayed matrix and stated eigenvalues disagree; damping labels conflict. | Correct the spectrum and regimes before using the proposed threshold. |
+| GQR67 / AFC7 | The absolute directional difference cannot stay nonzero when the mean absolute return vanishes under the printed definitions. | Correct the bound and distinguish absolute from relative asymmetry. |
+| GQR71 | Additive and exponential ranking scores can select different candidates. | Fix the scoring rule and its mathematical assumptions before testing independent ordinates. |
+| GQR42 | An integrated-exposure score cannot detect a reversal of order at matched doses. | Correct the order-selection argument and specify an order-sensitive model and control. |
+| GQR25–26 | A static asymmetric system can exhibit transient momentum; a general Hessian is not automatically a positive-definite metric. | Restrict the gating claim to the specified preparation and establish the metric/geodesic hypotheses. |
+| GQR48, 52 | Symmetry does not justify the asserted physical identifications; a finite comparator grid does not certify a global minimum. | Derive or withdraw the relevant claims and specify the optimization domain. |
+
+### Source, data and interpretation repairs
+
+- **GQR22–24, GQR29 and GQR85:** independently trace curvature and dephasing inputs, structural coordinates, figures and electronic states; remove circular evidence and propagate the PSII and Fe–S corrections. The reported Mn–water table in GQR85 also needs its caption reconciled.
+- **GQR61–62 and GQR70:** an exploratory mass–rapidity input array differs in all 24 entries from the published CMS table; its exact connection to the published figures remains unresolved. A ridge rule changes under rescaling from GeV to TeV, and covariance permutations require mathematically valid controls. Reconcile input tables, units, figure code and covariance before drawing stronger collider conclusions.
+- **GQR27–28, 37–41, 43–46 and 72:** recover figure-specific models, signed-current and storage accounting, calibration and matched controls. Separate simulated transport or admissible area from measured device performance.
+- **GQR54, 56–57 and 59:** recover spectral and ladder calculations and distinguish raw trajectories, folded plots, filtering, imposed probes and actual physical transitions.
+- **GQR77–84:** propagate the limits of the GQR88 audit, separating graph extraction, conditional persistence, absolute survival and claims of a shared biological or hydrodynamic mechanism.
+- **Earlier foundations (GQR2–10), GQR13 and other catalogue entries:** add relevant correction links and narrow unsupported generalizations. The register specifies where a new derivation, source recovery or independently validated comparison is still needed.
+
+### Progress, priorities and invitation to scrutiny
+
+The next correction campaign will focus first on finite mathematical defects, particularly GQR36, GQR55, GQR75–76, GQR73, GQR82, GQR67 and GQR71, in parallel with the remaining version and source-provenance checks. The exact/control spine — GQR86 and GQR89–91 — remains the preferred basis for the current Hamiltonian–network framework, within its stated assumptions. It is not necessary to defend an earlier claim simply because a later model is useful.
+
+The [full register](docs/audit-progress.md) contains 17 entries recording located corrections, reconstructions or reassessments and 48 grouped entries recording outstanding or bounded findings. These are **not** counts of individually resolved errors or a percentage of the programme scientifically validated. Some groups overlap, and some corrections address only one part of an article.
+
+Readers and researchers are invited to scrutinize the original equations, corrected derivations, numerical controls and source provenance, and to report remaining errors via [GitHub Issues](https://github.com/jamessutton600613-png/GQR/issues). Please identify the GQR number, manuscript version, equation or figure and, where possible, a reproducible counterexample.
+
+Earlier manuscripts remain available for provenance. Corrected editions take precedence over incompatible historical claims. This update does not report new simulations or independent peer review, and does not redistribute the internal audit archive or unpublished research material. Exact publication status is based on the available record evidence; not every DOI or later draft has been independently rechecked.
+
+---
+
 ## 14 December 2026 — Fusion corrective editions and index reconciliation
 
 The fusion research branch has undergone a further corrective reconstruction. The three December releases below are recorded in the author’s publication evidence on 14 December; they are distinct DOI families.
@@ -26,12 +95,6 @@ The Fire Star 13579 retrospective and historical critique provide provenance, no
 The revised [Programme Index](Programme_Index.md) records the publication/version evidence and outstanding questions, including the GQR18 numbering collision. The [reading guide](docs/entrypoints.md) and [repository guide](docs/repository-guide.md) distinguish current work from the historical archive.
 
 **Scope:** the records above describe corrective and computational work, not independent experimental endorsement. A complete live DOI-registry audit has not been performed for this update. Historical announcements below should be read as dated statements; current corrections take precedence.
-
----
-
-## 14 December 2026 — Scientific correction progress register
-
-A [new audit and upversion progress register](docs/audit-progress.md) reconciles the 24 November programme review (991 compiled manuscript pages, later-work lineage and selected Studio checks) with the December publication evidence. It identifies completed corrections and still-open mathematical, provenance and validation tasks. The original audit is not a peer review of every manuscript; the register does not distribute restricted or unpublished source material.
 
 ---
 

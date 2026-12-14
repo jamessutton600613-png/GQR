@@ -19,6 +19,14 @@ This repository is a public research navigation and documentation hub. The DOI-l
 | [Repository and archive guide](docs/repository-guide.md) | File roles, legacy snapshots and maintenance rules |
 | [GQE Studio](https://qge-transport-studio.refreshingchord16.chatgpt.site/) | Interactive research and educational demonstrations |
 
+## Audit progress at a glance — 14 December 2026
+
+**[Read the public scientific audit progress report](GQR%5ENEWS.md#14-december-2026--scientific-audit-progress-report-what-has-been-repaired-and-what-remains)** · [Detailed correction register](docs/audit-progress.md)
+
+Corrective editions and related reassessments are recorded for GQR12, 14–17, 19–21, 47, 49, 50, 66, 88 and 92. GQR11, 18 and 51 have remaining publication, identity or correction questions. Publication does not establish experimental validation; GQR92's negative result also requires corresponding amendments to earlier Fe–S papers.
+
+**Known unresolved mathematical defects** include the GQR36 dephasing generator, GQR55 cycle-spectrum argument, GQR75–76 closed-loop integral, GQR73 planar helicity, GQR82 eigenvalues, GQR67 asymmetry bound and GQR71 ranking functions. Independent structural and collider source-provenance work also remains. The register identifies the specific findings and next actions rather than treating all older manuscripts as equally validated.
+
 ## Current mathematical framework
 
 The preferred entry point is [GQR90 / JPA1](https://doi.org/10.5281/zenodo.23392868), the reduced-representation Hamiltonian–network framework. Three companion works clarify separate mathematical questions:
