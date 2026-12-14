@@ -1,5 +1,7 @@
 # QGE / AOI Programme — Annotated Notebook Pipeline Index
 
+> **Archive status, 14 December 2026:** this remains the 2 September notebook audit, not a new rerun or a current inventory of every notebook. Later corrective publications and the [Programme Index](Programme_Index.md) take precedence on scientific status. Preserve source variants, parameters and outputs; do not treat provisional labels as validated results.
+
 **Consolidated audit edition: 2 September 2026**  
 **Scope of this revision:** lossless reconciliation of the latest notebook audit with the two preceding index layers, with a substantially rebuilt 196–249 interval.
 

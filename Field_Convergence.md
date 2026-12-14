@@ -1,5 +1,7 @@
 # 🌐 QGRE (fomerly GQR/QGE/AOI) Convergence Reports
 
+> **Literature context and historical commentary.** External research establishes its own results under its own assumptions. Programme-level similarities are not independent validation of GQR, nor endorsements by named researchers. Individual historical citations and interpretations have not all been rechecked. Consult the [Programme Index](Programme_Index.md) and [current corrections](GQR%5ENEWS.md).
+
 ## 🧬 Geometry and orbital symmetry organise multicentred catalysis
 
 📚 Primary research: Woojin Lee et al., “Harnessing through-space orbital interactions for multicentred organosulfur catalysis,” *Nature Catalysis*, published 2 September 2026. [DOI: 10.1038/s41929-026-01602-y](https://doi.org/10.1038/s41929-026-01602-y).

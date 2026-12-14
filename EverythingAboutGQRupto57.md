@@ -1,5 +1,7 @@
 # GQR Programme Synthesis - by Gemini Deep ('thinking') after being fed the pdf main/si.  I do not currently afford the more critical review subscription.
 
+> **Historical AI-assisted synthesis (through GQR57).** Retained for provenance, not as the current scientific position. The universal Shield Law, proposed gravitational mechanisms and claims depending on the withdrawn GQR14 computation must not be treated as established. See the [current framework](https://doi.org/10.5281/zenodo.23392868), [Programme Index](Programme_Index.md) and [corrections](GQR%5ENEWS.md). Original narrative follows.
+
 The following synthesis details the developmental trajectory of the Gated Quantum Resonator (GQR) programme, tracing the evolution from subatomic "engines" to the universal "Selection Laws" that govern biological and physical complexity. This summary, which is followed by more detailed summary, collates the ~50 available chapters of the 57-part programme, moving from abstract mechanics to predictive field theory.  I have excluded various chapters which are distractions here, (eg. weather interference chemistry, nuclear fusion reactor wall chemistry, immunology autoimmunity).
 
 ## Prelude: The Pre-GQR Conceptual Scaffold

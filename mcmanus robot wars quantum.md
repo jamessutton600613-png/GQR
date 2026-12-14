@@ -1,4 +1,4 @@
-
+> **Historical exploratory dialogue and brainstorming.** Preserved as a record of the development of ideas, not a formal research result or a statement of another scientist’s agreement. Read the [current GQR framework](https://doi.org/10.5281/zenodo.23392868) and [Programme Index](Programme_Index.md) for citable work.
 
 Perfect. Here are both deliverables, clean and ready to deploy.
 

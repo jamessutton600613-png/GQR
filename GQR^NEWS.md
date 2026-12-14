@@ -1,10 +1,39 @@
-# News / Updates
+# Programme news and corrections
 
-Congratulations, you've created the first discussion in jamessutton600613-png/GQR! under 'discussions' tab above.
+[Programme Index](Programme_Index.md) · [Repository home](README.md) · [GQE Studio](https://qge-transport-studio.refreshingchord16.chatgpt.site/)
 
-## https://qge-transport-studio.refreshingchord16.chatgpt.site/gqr91 ##
+## 14 December 2026 — Fusion corrective editions and index reconciliation
 
-9 December 2026 — From scientific reconstruction to GQE Ltd
+The fusion research branch has undergone a further corrective reconstruction. The three December releases below are recorded in the author’s publication evidence on 14 December; they are distinct DOI families.
+
+| Publication | Current record and scientific position |
+|---|---|
+| GQR20 | [v2 — Geometry and plasma stability](https://doi.org/10.5281/zenodo.25199161). The waveguide remains a historical analogy. Identical geometry or spectra need not imply equivalent transient stability; established MHD and transport models remain the baseline. |
+| GQR21 | [v2 — Bayesian thermodynamic smart walls](https://doi.org/10.5281/zenodo.25200277). Monitoring, uncertainty and statistical inference are separated from the unsupported macroscopic Shield Law and performance targets. |
+| GQR49 | [v3 — Electronic plasma anti-catalysis](https://doi.org/10.5281/zenodo.25197641). Counterexamples distinguish Hessian sensitivity, risk and dynamical stability. The mistaken cross-upload of GQR XX has been corrected. |
+
+The Fire Star 13579 retrospective and historical critique provide provenance, not an experimentally validated fusion design. The GQR49 historical reading copy was renamed to distinguish it from GQR20; the corresponding older library copy has matching extracted text but is not byte-identical. Original version records remain available.
+
+### Wider December reconciliation
+
+- GQR19: [10 November reconstruction](https://doi.org/10.5281/zenodo.24114813) supersedes the older unfinished status.
+- GQR XI: corrective ChemRxiv v3 is reported public; affiliation correction requires confirmation.
+- GQR XII: [corrective v4](https://doi.org/10.5281/zenodo.25013053) was announced on 9 December; v4.1 upload remains unconfirmed.
+- OperA I and II: [GQR47 v5](https://doi.org/10.5281/zenodo.25017358) and [GQR50 v5](https://doi.org/10.5281/zenodo.25017575). A corrective GQR51 PDF is visible in the author’s record evidence; the exact new version DOI remains to reconcile.
+- GQR66: [supplementary mathematical audit](https://doi.org/10.5281/zenodo.25018817).
+- GQR95: [controlled spatial-coupling benchmark](https://doi.org/10.5281/zenodo.24365802).
+
+The revised [Programme Index](Programme_Index.md) records the publication/version evidence and outstanding questions, including the GQR18 numbering collision. The [reading guide](docs/entrypoints.md) and [repository guide](docs/repository-guide.md) distinguish current work from the historical archive.
+
+**Scope:** the records above describe corrective and computational work, not independent experimental endorsement. A complete live DOI-registry audit has not been performed for this update. Historical announcements below should be read as dated statements; current corrections take precedence.
+
+---
+
+## Earlier news
+
+[GQE Studio: GQR91](https://qge-transport-studio.refreshingchord16.chatgpt.site/gqr91)
+
+### 9 December 2026 — From scientific reconstruction to GQE Ltd
 
 Programme update: 11 November–9 December 2026
 
@@ -14,7 +43,7 @@ The programme is increasingly focused on developing tools that augment establish
 
 ---
 
-GQR95 — when greater spatial detail does not improve transport
+#### GQR95 — when greater spatial detail does not improve transport
 
 19 November 2026
 
@@ -32,11 +61,11 @@ The negative result is scientifically useful: adding geometric complexity does n
 
 The contribution is a reproducible comparative methodology, rather than a universal ranking of molecular geometries or a demonstration of quantum advantage.
 
-"Read GQR95" (https://doi.org/10.5281/zenodo.24365802)
+[Read GQR95](https://doi.org/10.5281/zenodo.24365802)
 
 ---
 
-GQR89 — further exact transport mathematics
+#### GQR89 — further exact transport mathematics
 
 21 November 2026
 
@@ -50,15 +79,15 @@ The result has been checked through algebraic and numerical calculations within 
 
 This provides a more precise transport prediction while further distinguishing model-specific mathematical results from earlier universal-law interpretations.
 
-"Read GQR89 / JCP1" (https://doi.org/10.5281/zenodo.22304666)
+[Read GQR89 / JCP1](https://doi.org/10.5281/zenodo.22304666)
 
 ---
 
-GQR66 — the Riemann hypothesis and a changing mathematical frontier
+#### GQR66 — the Riemann hypothesis and a changing mathematical frontier
 
 21 November–9 December 2026
 
-The announcement on 20 November 2026 of a Lean-formalised proof of the Riemann hypothesis by Levent Alpöge, working with Claude, represents an extraordinary development in AI-assisted mathematics.
+On 20 November 2026 Levent Alpöge announced an AI-assisted Lean-formalised proof of the Riemann hypothesis. The [Clay Mathematics Institute statement of 4 December](https://www.claymath.org/news/millennium-prize-problems-update/) recognises the significance of the announcement while distinguishing formal verification from the task of developing rigorous human understanding. This external development is not a validation of GQR66.
 
 The Clay Mathematics Institute's statement of 4 December recognises the historic significance of the announcement, while emphasising the continuing importance of rigorous human understanding and mathematical evaluation.
 
@@ -70,12 +99,12 @@ All six original documents are retained unchanged, together with the additional 
 
 The work now serves primarily as a historical and educational investigation of spectral selection and arithmetic constraints.
 
-- "Updated GQR66 record" (https://doi.org/10.5281/zenodo.25018817)
-- "Clay Mathematics Institute statement" (https://www.claymath.org/news/millennium-prize-problems-update/)
+- [Updated GQR66 record](https://doi.org/10.5281/zenodo.25018817)
+- [Clay Mathematics Institute statement](https://www.claymath.org/news/millennium-prize-problems-update/)
 
 ---
 
-Materials for Quantum Technology
+#### Materials for Quantum Technology
 
 24 November 2026 — Institute of Physics, London
 
@@ -89,7 +118,7 @@ These discussions do not constitute established partnerships or institutional en
 
 ---
 
-GQR XI and XII — reconstructing the original foundations
+#### GQR XI and XII — reconstructing the original foundations
 
 December 2026
 
@@ -117,11 +146,11 @@ An accompanying arithmetic audit identified discrepancies in 30 of 34 historical
 
 The earlier universal Shield Law, economic, environmental and fusion projections are withdrawn. The historical documents remain available for provenance.
 
-"Read GQR XII v4" (https://doi.org/10.5281/zenodo.25013053)
+[Read GQR XII v4](https://doi.org/10.5281/zenodo.25013053)
 
 ---
 
-OperA — mathematical audit and reconstruction of quantum-channel theory
+#### OperA — mathematical audit and reconstruction of quantum-channel theory
 
 9 December 2026
 
@@ -129,11 +158,12 @@ The Operational Admissibility programme has undergone a substantial mathematical
 
 Its central question remains: how far is a physical quantum channel from independently implementable product dynamics, and how does that distance behave under noise and composition?
 
-Manuscript| Current status
-GQR47 / OperA I| "Corrective v5 published" (https://doi.org/10.5281/zenodo.25017358)
-GQR50 / OperA II| "Corrective v5 published" (https://doi.org/10.5281/zenodo.25017575)
-GQR51 / OperA III| Corrective revision prepared; publication confirmation pending
-OperA IV| Preliminary analytical manuscript under development
+| Manuscript | Current status |
+| --- | --- |
+| GQR47 / OperA I | [Corrective v5 published](https://doi.org/10.5281/zenodo.25017358) |
+| GQR50 / OperA II | [Corrective v5 published](https://doi.org/10.5281/zenodo.25017575) |
+| GQR51 / OperA III | Corrective revision prepared; publication confirmation pending |
+| OperA IV | Preliminary analytical manuscript under development |
 
 OperA I — exact mathematics replaces empirical calibration
 
@@ -167,7 +197,7 @@ The developing fourth manuscript investigates the distinction between spectral a
 
 The work is partly stimulated by the February 2026 paper of Aponte and Rosas concerning preservation of spectral property (ωπ).
 
-"Mathematical reference" (https://doi.org/10.3390/math14040593)
+[Mathematical reference](https://doi.org/10.3390/math14040593)
 
 Explicit examples demonstrate that identical channel spectra do not necessarily imply identical distances from independent product dynamics.
 
@@ -177,7 +207,7 @@ The original OperA APS submissions did not proceed to external peer review. The 
 
 ---
 
-GQE Ltd — from scientific research towards engineering
+#### GQE Ltd — from scientific research towards engineering
 
 GQE Ltd has been established in the United Kingdom to develop the scientific and commercial opportunities emerging from the programme.
 
@@ -213,7 +243,7 @@ GQE Studio — an interactive scientific publishing environment
 
 GQE Studio has been launched.
 
-"Visit GQE Studio" (https://qge-transport-studio.refreshingchord16.chatgpt.site/)
+[Visit GQE Studio](https://qge-transport-studio.refreshingchord16.chatgpt.site/)
 
 The Studio brings together interactive models, scientific explanations, mathematical investigations, educational resources, visual art and music.
 
@@ -231,7 +261,7 @@ AI-assisted verification does not replace independent scientific review.
 
 The historical archive is retained, with subsequent corrections taking precedence where interpretations conflict.
 
-"Programme Index" (https://github.com/jamessutton600613-png/GQR/blob/main/Programme_Index.md) · "ORCID" (https://orcid.org/0009-0004-9189-6099) · "GitHub Issues and scientific feedback" (https://github.com/jamessutton600613-png/GQR/issues)
+[Programme Index](https://github.com/jamessutton600613-png/GQR/blob/main/Programme_Index.md) · [ORCID](https://orcid.org/0009-0004-9189-6099) · [GitHub Issues and scientific feedback](https://github.com/jamessutton600613-png/GQR/issues)
 
 ---
 

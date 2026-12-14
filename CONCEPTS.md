@@ -1,154 +1,39 @@
-# Conceptual intuition (non-formal)
+# Conceptual intuition — geometry, dynamics and selection
 
-This document provides **conceptual intuition and analogies** for the
-Gated Quantum Resonator (GQR) framework.
-It is not a source of formal derivations or claims, but a guide to
-how the framework should be *mentally parsed*.
+*Current orientation · 14 December 2026*
 
-Readers interested in formal definitions, results, or evidence
-should consult the individual GQR manuscripts cited via DOI.
+[Current framework (GQR90)](https://doi.org/10.5281/zenodo.23392868) · [Programme Index](Programme_Index.md) · [Methods](METHODS.md)
 
----
+This document is a conceptual guide, not a source of new physical laws. The earlier version is preserved in [repository history](https://github.com/jamessutton600613-png/GQR/blob/828dec714f00033d8910531339b0205adc2b009b/CONCEPTS.md).
 
-## What GQR is (in one sentence)
+## What the programme investigates
 
-GQR treats **geometry and constraint** as the primary selectors of
-quantum and molecular dynamics, with trajectories, coherence,
-and probabilities emerging as secondary consequences.
+Geometry, boundary conditions, coupling structure and temporal ordering can condition the transitions available to a system. The state, generator, environment, driving and measurement determine how those transitions actually evolve and are observed. Geometry alone is insufficient to determine dynamics, stability or outcome probabilities.
 
----
+| Term | Working meaning |
+|---|---|
+| Geometry | A specified spatial, configuration-space, graph or state-space structure; these are not interchangeable |
+| Accessibility | The available transitions or reachable states under a specified dynamical model and constraints |
+| Gate | A defined change in coupling, Hamiltonian, transition rate or permitted operation |
+| Ordering | Dependence on the sequence of operations or accessible transitions |
+| Recurrence | Return of a defined observable, state or representation, which need not imply complete state restoration |
+| Persistence | Retention of a specified property over a defined time or perturbation history |
+| Survivor motif | A candidate persistent organisation under the stated dynamics and selection criterion |
 
-## Measurement as gating (core intuition)
+## A mechanical analogy: basketball
 
-In GQR, a “measurement” is not an observer-induced collapse.
-It is the **selection enforced by geometry, boundary conditions,
-and constraint**.
+A hoop and rim restrict possible classical trajectories. The analogy illustrates how geometry and timing can filter a set of possible paths. A useful quantum model must additionally specify the quantum state, evolution, environmental interaction and measurement. A basketball has a definite classical trajectory; a quantum state need not.
 
-A dynamical outcome becomes fixed when the system passes through
-an admissible geometric gate — not when it is later recorded
-by the environment.
+The analogy does **not** establish that quantum outcomes are fixed before decoherence, that the environment merely records outcomes, or that geometric selection replaces quantum measurement theory. Noise and dissipation may change the dynamics and outcomes themselves.
 
-Environmental decoherence records outcomes; it does not create them.
+## Coherence, memory and observable return
 
----
+Phase, population, coherence, conditional survival and absolute survival are different observables. The distinction matters when interpreting apparent recurrence, butterfly plots, dark states and persistent networks. Noncommuting operations and geometric phases can retain information about an ordered path in appropriate models; apparent branch jumps can also result from the representation or plotting procedure.
 
-## Basketball as an analogy (used carefully)
+The [GQR88 audit](https://doi.org/10.5281/zenodo.23306261) and [GQR89–91/86 framework sequence](Programme_Index.md#post-q1-exactcontrol-spine) provide useful examples of the importance of separating these questions.
 
-Basketball provides a near-complete intuition for geometry-gated selection,
-provided it is not overextended.
+## Scope
 
-### Mapping
+The programme seeks inspectable reduced representations and comparisons with established methods. A mathematical equivalence between two representations does not establish a common microscopic mechanism, a gravitational interaction, a quantum computational advantage or an experimental result. The universal Shield-law claim and the GQR14 computational proof are not retained in the current framework.
 
-| Basketball element | GQR analogue |
-|-------------------|-------------|
-| Ball | Quantum amplitude / wavepacket |
-| Hoop | Geometric gate (allowed transition region) |
-| Rim | Boundary conditions / constraints |
-| Net | Irreversible outcome encoding |
-| Shot release | Ultrafast quantum transition |
-| Crowd / air / noise | Environment (decoherence bath) |
-| Scoreboard | Classical record |
-
----
-
-### Why the analogy works
-
-**1. Outcome is fixed before the noise**
-
-Once the ball passes cleanly through the hoop, the outcome is already determined.
-Crowd noise, air turbulence, and observation do not reverse the score.
-
-This mirrors GQR’s central claim:
-
-> Dynamical outcomes are fixed prior to environmental decoherence.
-
-Decoherence corresponds to the *scoreboard update*, not the cause of the score.
-
----
-
-**2. No long-range coherence is required**
-
-The ball does not need to:
-- remain coherent across the court
-- exist in macroscopic superposition
-- be entangled with the crowd
-
-It only needs the **correct local geometry and timing**.
-
-Likewise, GQR does not rely on long-lived macroscopic coherence or sustained
-entanglement in biological or warm systems.
-
----
-
-**3. The rim enforces selection**
-
-The rim does not “decide” philosophically.
-It simply filters trajectories.
-
-- Most shots are forbidden paths
-- Some graze the rim (boundary interaction)
-- A clean swish is an allowed gate traversal
-
-This mirrors geometry-enforced selection rules in GQR.
-
----
-
-**4. Decoherence is not failure**
-
-A missed shot is not caused by the crowd or air noise.
-It is caused by failure to satisfy the geometry.
-
-Similarly, decoherence does not explain why a transition occurred or failed;
-geometry does.
-
----
-
-## Where the analogy breaks (important)
-
-To remain honest:
-
-- Basketball is classical
-- The ball has a definite position at all times
-- There is no true quantum superposition
-
-However, GQR explicitly does **not** rely on:
-- macroscopic superposition
-- long-range coherence
-- observer-induced collapse
-
-Therefore, the analogy breaks only in regimes that GQR does not claim to operate in.
-
----
-
-## Relation to standard decoherence theory
-
-GQR is fully compatible with standard decoherence theory,
-including the timescale estimates of Tegmark.
-
-The framework concerns **ultrafast, geometry-gated quantum transitions**
-whose outcomes are fixed before environmental decoherence becomes relevant.
-
-Decoherence limits what can be *observed*, not what can *occur*.
-
----
-
-## What this intuition is for (and not for)
-
-This document exists to:
-- provide intuition
-- prevent category errors
-- clarify scope
-
-It is **not**:
-- a proof
-- a substitute for formal methods
-- a claim of macroscopic quantum coherence
-
-Formal results, data, and derivations are contained in the cited GQR manuscripts.
-
----
-
-## One-line summary
-
-> GQR is about **gates, not ghosts**:
-geometry determines what can happen; noise only records what already did.
+For domain-specific results, consult the cited manuscripts and their corrections. The purpose of this conceptual language is to formulate testable questions, not to substitute analogy for evidence.

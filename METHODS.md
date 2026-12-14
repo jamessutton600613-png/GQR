@@ -1,3 +1,29 @@
+# Methods and evidence in the GQR / QGE programme
+
+[Repository home](README.md) · [Programme Index](Programme_Index.md) · [Current framework](https://doi.org/10.5281/zenodo.23392868)
+
+## Current methodological orientation — 14 December 2026
+
+A reduced Hamiltonian or network representation is useful when its variables, dynamics, approximations and observable predictions are stated explicitly. It is not a replacement for established molecular dynamics, electronic structure, QM/MM, plasma models or independent experiments.
+
+For each study, distinguish:
+
+1. **Input and representation:** physical structure, coordinates, state variables, units and the source of the couplings.
+2. **Generator:** Hamiltonian, rate model, dissipators, external driving and boundary conditions.
+3. **Observable:** population, phase, flux, conditional survival, absolute survival, or another defined quantity.
+4. **Control and validation:** numerical convergence, matched baselines, sensitivity, independently held-out data where applicable, and uncertainty.
+5. **Claim scope:** exact mathematical statement, numerical model result, physical hypothesis or validated measurement.
+
+Geometry is not itself an evolution law. A Hessian is not automatically a physical metric or stability certificate. The [GQR20](https://doi.org/10.5281/zenodo.25199161) and [GQR49](https://doi.org/10.5281/zenodo.25197641) corrections give explicit mathematical counterexamples. The [GQR16 worked example](https://doi.org/10.5281/zenodo.23984591) distinguishes matching mean motion from matching a reduced state; [GQR95](https://doi.org/10.5281/zenodo.24365802) provides a negative benchmark for adding spatial detail.
+
+The [notebook pipeline](NOTEBOOK_PIPELINE_INDEX%20%281%29.md) and the paper-specific source packages document earlier calculations. An archived notebook name does not imply that it has been rerun or validated.
+
+## Historical methods narrative
+
+The material below is retained to show the development of the programme. Earlier claims about the universal Shield Law, 8F4I, general cross-domain equivalence and gravitational or catalytic mechanisms are subject to the [corrective editions](Programme_Index.md#december-2026--corrective-releases-and-record-reconciliation). This historical narrative is not a current proof or implementation specification.
+
+---
+
 # QGRE: The 7 Phases and Relevance to Molecular Dynamics
 ## QGRE: The 7 Phases — In Brief
 ### 🧪 PHASE I — Birth

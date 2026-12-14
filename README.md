@@ -1,390 +1,74 @@
-Quantum Resonators in Biology
+# GQR / QGE — Quantum Geometry Resonance Engines
 
-Programme Index
+**James R. F. Sutton · Independent research · Programme orientation updated 14 December 2026**
 
+The Gated Quantum Resonator (GQR) and Quantum Geometry Engine (QGE) programme studies geometry-conditioned transport, coupled dynamical systems, accessibility, recurrence and selective persistence. Its aim is to develop useful mathematical and computational representations that **augment**, rather than replace, established quantum chemistry, molecular dynamics, materials science, mathematical physics and scientific computing.
 
----
+This repository is a public research navigation and documentation hub. The DOI-linked manuscripts are the citable research record; the repository is not a released production simulation engine.
 
-Geometry-Conditioned Transport and Cross-Disciplinary Modelling
+## Start here
 
-The GQR / QGRE programme explores whether several apparently distinct transport phenomena across biology, chemistry, condensed matter, hydrodynamics, and open quantum systems may admit partially unified organisational interpretations under geometry-first and recurrence-conditioned modelling frameworks.
+| Resource | Purpose |
+|---|---|
+| [Programme Index](Programme_Index.md) | Complete numbered programme, current corrections, archival identities and recorded DOI version history |
+| [News and corrections](GQR%5ENEWS.md) | Chronological updates; newest corrections take precedence over historical announcements |
+| [Reading guide](docs/entrypoints.md) | Suggested routes by scientific interest |
+| [Concepts](CONCEPTS.md) | Current conceptual vocabulary and limits of mechanical analogies |
+| [Methods](METHODS.md) | Modelling, controls and historical methodological development |
+| [Repository and archive guide](docs/repository-guide.md) | File roles, legacy snapshots and maintenance rules |
+| [GQE Studio](https://qge-transport-studio.refreshingchord16.chatgpt.site/) | Interactive research and educational demonstrations |
 
-The programme originated from long-standing interests in:
+## Current mathematical framework
 
-catalytic transport,
+The preferred entry point is [GQR90 / JPA1](https://doi.org/10.5281/zenodo.23392868), the reduced-representation Hamiltonian–network framework. Three companion works clarify separate mathematical questions:
 
-adaptive biological systems,
+| Work | Main contribution within its specified model |
+|---|---|
+| [GQR89](https://doi.org/10.5281/zenodo.22304666) | Exact mean-residence optimum for a lossy quantum bridge |
+| [GQR91](https://doi.org/10.5281/zenodo.22666875) | Competing loss and invariant dark-subspace response |
+| [GQR86](https://doi.org/10.5281/zenodo.22707693) | Bridge observability and the exact neutral set |
 
-proton-coupled electron transfer,
+These are complementary results, not independent experimental validations of a universal theory. Exact statements, model assumptions, numerical tests and proposed physical applications are distinguished throughout the current framework.
 
-geometry-conditioned accessibility,
+## Research strands
 
-recurrence dynamics,
+| Strand | Selected reading |
+|---|---|
+| Biological machinery and enzymology | [GQR19 reconstruction](https://doi.org/10.5281/zenodo.24114813), [GQR XII corrective edition](https://doi.org/10.5281/zenodo.25013053), [Fe–S prospective audit, GQR92](https://doi.org/10.5281/zenodo.23102000), [FMO modelling, GQR94](https://doi.org/10.5281/zenodo.23327303) |
+| Geometry and ordered transport | [GQR36](https://doi.org/10.5281/zenodo.18307968), [GQR55](https://doi.org/10.5281/zenodo.18917526), [GQR57](https://doi.org/10.5281/zenodo.19120331) |
+| Quantum memory and recurrence | [GQR53](https://doi.org/10.5281/zenodo.18877774), [GQR59](https://doi.org/10.5281/zenodo.19370496), [GQR67](https://doi.org/10.5281/zenodo.19643941), [GQR72](https://doi.org/10.5281/zenodo.19893503) |
+| Operational admissibility | [OperA I corrective v5](https://doi.org/10.5281/zenodo.25017358), [OperA II corrective v5](https://doi.org/10.5281/zenodo.25017575), [GQR51 / OperA III family](https://doi.org/10.5281/zenodo.18751738) (precise corrected version still to reconcile) |
+| Survivor Motifs | [GQR84 / SM3](https://doi.org/10.5281/zenodo.20541218), [GQR88 numerical audit](https://doi.org/10.5281/zenodo.23306261) |
+| Fusion and plasma boundary research | [GQR20 v2](https://doi.org/10.5281/zenodo.25199161), [GQR21 v2](https://doi.org/10.5281/zenodo.25200277), [GQR49 v3](https://doi.org/10.5281/zenodo.25197641) |
 
-and constrained transport persistence.
+The programme also includes the pre-GQR archive, the Germinal Centre / GC-arc research programme, graphene and cuprate investigations, mathematical studies and collider-data analyses. See the [complete index](Programme_Index.md) for their roles and version history.
 
+## Scientific status and corrections
 
-A recurring observation motivating the work is that many transport phenomena develop at the boundary between disciplines:
+- The programme is work in progress; repository deposits and AI-assisted checks are not substitutes for independent peer review.
+- GQR14's computational results are withdrawn. The [GQR14 critical edition](https://doi.org/10.5281/zenodo.23341646) and [GQR15 correction](https://doi.org/10.5281/zenodo.23342872) document the audit.
+- The proposed universal Shield Law is not established. The relevant corrective editions supersede unsupported general-law and performance claims.
+- GQR16 and GQR17 have reconstructed public versions. GQR18 contains distinct historical works whose numbering remains under reconciliation. GQR19 has been reconstructed as a biological-machinery perspective.
+- The historical Fire Star vision is speculative; the December fusion corrections retain testable questions about geometry, monitoring and risk, not a validated reactor.
+- A negative result matters: GQR92 weakens the earlier Fe–S ordering claim, and [GQR95](https://doi.org/10.5281/zenodo.24365802) finds that increased spatial detail does not necessarily improve transport in the tested network.
 
-physics,
+The present operational models use explicitly specified conventional mathematical and physical dynamics. Historical gravitational, quantum-mechanical and cross-domain speculations are not established mechanisms. No new fundamental force or experimental endorsement is claimed here.
 
-chemistry,
+## Software, data and provenance
 
-biology,
+The [kernel directory](kernel/README.md) contains design-stage documentation rather than a production implementation. The [notebook pipeline index](NOTEBOOK_PIPELINE_INDEX%20%281%29.md) records archived computational development; numerical claims require examination of the relevant code, inputs, controls and version.
 
-materials science,
+The [machine-readable index](gqr_programme_index.json) mirrors the canonical Markdown index. Historical metrics and file lists are retained as dated or undated archival snapshots, not live statistics or definitive current file inventories.
 
-hydrodynamics,
+This repository preserves earlier scientific ideas, critiques and development notes. For publication, cite the specific manuscript DOI and version; inspect that record's access conditions and licence. A public repository file does not automatically establish patent status, licence rights, export clearance or commercial readiness.
 
-information theory,
+## Collaboration and feedback
 
-and complex systems.
+Independent mathematical scrutiny, replication and appropriate experimental collaboration are welcome. GQE Ltd is intended to develop tools complementary to existing scientific and engineering disciplines. Public documentation is separate from confidential or patent-sensitive development.
 
+- [Programme news](GQR%5ENEWS.md)
+- [GitHub Issues](https://github.com/jamessutton600613-png/GQR/issues)
+- [ORCID](https://orcid.org/0009-0004-9189-6099)
+- [Field convergence and literature context](Field_Convergence.md)
 
-As a result, several potentially related ideas concerning:
-
-ultrafast local transition structure,
-
-environmental transport filtering,
-
-transient coherence-assisted selection,
-
-recurrence-conditioned transport,
-
-and geometry-governed accessibility
-
-
-often evolved separately across different specialist communities using different technical languages and modelling assumptions.
-
-The present programme investigates whether some of these behaviours may be interpretable within a broader geometry-/transport-oriented organisational framework while remaining fully compatible with standard quantum chemistry, open quantum systems theory, statistical mechanics, hydrodynamics, and condensed-matter modelling.
-
-
----
-
-Context
-
-Several components of the GQR framework originated from work that did not conform naturally to the scope expectations of conventional specialist journals. In many cases, submissions were assessed primarily as cross-disciplinary or outside journal remit rather than technically incorrect in substance.
-
-This experience highlighted the difficulty of evaluating geometry-first and transport-level synthesis work within highly specialised publication structures, particularly where concepts span:
-
-biological transport,
-
-quantum chemistry,
-
-active matter,
-
-hydrodynamics,
-
-topology,
-
-and recurrence systems simultaneously.
-
-
-The programme therefore makes extensive use of:
-
-open-access publication,
-
-scope-flexible repositories,
-
-iterative synthesis papers,
-
-and transparent DOI-linked archiving.
-
-
-Scientific scope, disciplinary fit, and long-term validity are treated here as partially independent questions.
-
-
----
-
-A Note for Interdisciplinary Readers
-
-Readers familiar with debates around “quantum biology” may reasonably wonder whether this work invokes:
-
-macroscopic quantum coherence,
-
-nonstandard quantum mechanics,
-
-exotic long-range entanglement claims,
-
-or departures from accepted decoherence physics.
-
-
-It does not.
-
-All physical assumptions within the GQR framework remain within:
-
-standard quantum chemistry,
-
-open quantum systems theory,
-
-condensed-matter transport modelling,
-
-hydrodynamics,
-
-and statistical physics.
-
-
-The framework introduces:
-
-no new particles,
-
-no new forces,
-
-no nonstandard observables,
-
-and no departures from established quantum mechanics.
-
-
-Instead, the programme focuses primarily on:
-
-ultrafast, local, geometry-conditioned transport selection
-
-in which:
-
-geometry,
-
-recurrence,
-
-damping,
-
-accessibility,
-
-and environmental interaction
-
-
-shape which transport pathways remain dynamically survivable under noisy conditions.
-
-Quantum effects therefore enter primarily as:
-
-transient transport-selection mechanisms,
-
-recurrence-conditioned filtering processes,
-
-or structured accessibility constraints,
-
-
-rather than as indefinitely preserved coherent states.
-
-Where higher-dimensional Hamiltonians, topology-conditioned recurrence systems, or unconventional transport geometries appear, these arise from:
-
-coarse-grained projection,
-
-multi-centre coupling,
-
-constrained traversal structure,
-
-hydrodynamic closure,
-
-or reduced transport grammars,
-
-
-all of which are standard modelling strategies within modern theoretical physics and chemistry.
-
-Readers may therefore interpret the programme as:
-
-a geometry-first organisational re-framing
-of familiar transport and recurrence principles,
-rather than a proposal of exotic physics.
-
-
----
-
-Encouraging Results (Provisional)
-
-Encouraging results have been obtained from applying geometry-/transport-conditioned modelling approaches to several experimentally characterised systems, including:
-
-the oxygen-evolving complex (OEC) of photosystem II
-
-Fe–S cluster enzymes
-
-proton-coupled electron transfer systems
-
-YBCO (YBa₂Cu₃O₇₋ₓ) superconducting architectures
-
-Dirac quantum fluids and extreme transport anomalies
-
-AFC quantum memory recurrence systems
-
-hydrodynamic transport ecologies and squirmer systems
-
-recurrence-topology survivor manifolds
-
-collider suppression and covariance landscapes
-
-
-In each case, analysis focuses on:
-
-experimentally resolved geometry,
-
-transport accessibility,
-
-recurrence structure,
-
-ordering sensitivity,
-
-environmental filtering,
-
-and constrained transition dynamics.
-
-
-All results are derived using:
-
-established structural data,
-
-experimental measurements,
-
-standard transport theory,
-
-or accepted quantum-chemical / condensed-matter formalisms,
-
-
-with the GQR framework acting primarily as a:
-
-geometry- and persistence-conditioned organisational layer.
-
-No assumptions of long-lived macroscopic coherence or nonstandard quantum effects are required.
-
-All findings should presently be regarded as:
-
-exploratory,
-
-provisional,
-
-and under continuing refinement and critical evaluation.
-
-
-Further:
-
-peer review,
-
-independent replication,
-
-mathematical formalisation,
-
-and experimental testing
-
-
-will determine their eventual scope and limitations.
-
-
----
-
-Repository Purpose
-
-This repository serves primarily as:
-
-a navigation hub,
-
-programme map,
-
-synthesis layer,
-
-and orientation structure
-
-
-for a large interconnected multi-manuscript research programme.
-
-Authoritative citable records are maintained through:
-
-ChemRxiv
-
-Zenodo
-
-
-using DOI-linked archival publication.
-
-For citation and long-term reference, readers should preferentially use the DOI-linked records.
-
-
----
-
-How to Read the GQR Programme
-
-This is a live interdisciplinary research programme under active development.
-
-Readers are not expected to read everything.
-
-Different parts of the programme operate at different levels:
-
-🧠 Conceptual / synthesis papers
-organisational framing and transport-level intuition
-
-⚙️ Methods papers
-modelling frameworks, recurrence systems, admissibility dynamics, transport architectures
-
-🧩 Kernel papers
-geometry-first transport structure and persistence-selection formalisms
-
-🌊 Hydrodynamic and biological transport papers
-recurrence-conditioned transport persistence in open dissipative systems
-
-⚛️ Quantum transport and AFC papers
-recurrence filtering, admissibility selection, sparse survivor manifolds
-
-📉 Topology and compression papers
-survivor rails, recurrence ecologies, topology compression, transport arbitration
-
-
-Readers concerned with validation of a particular result are encouraged to consult the relevant manuscript directly rather than attempting to traverse the entire programme sequentially.
-
-
----
-
-Programme Direction
-
-More recent parts of the programme increasingly focus on:
-
-selective persistence,
-
-hydrodynamic closure,
-
-recurrence-conditioned transport,
-
-sparse survivor topology,
-
-admissibility filtering,
-
-and topology compression
-
-
-across:
-
-biological transport,
-
-active matter,
-
-open quantum systems,
-
-recurrence architectures,
-
-and constrained dynamical ecologies.
-
-
-A major recent synthesis milestone is:
-
-🌊🔁⚛️
-Hydrodynamic Closure, Selective Persistence, and Recurrence Topology in Biological and AFC Transport Systems
-
-which attempts to unify:
-
-AFC recurrence systems,
-
-photosynthetic transport,
-
-cochlear resonance sharpening,
-
-hydrodynamic squirmer persistence,
-
-and recurrence-topology survivor ecologies
-
-
-within a common transport-selection grammar governed by:
-
-selective persistence under dissipative recurrence.
-
-
----
-
-Field Convergence and Context
-
-Field_Convergence
+Generative AI has assisted with analysis, programming, mathematical exploration and manuscript reconstruction. Responsibility for the research claims and their independent verification remains with the scientific process.

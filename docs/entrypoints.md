@@ -1,54 +1,31 @@
 # How to read the GQR programme
 
-This repository supports a **live, multi-manuscript research programme**.
-Readers are **not expected to read everything**, nor to follow a fixed order.
+*Reading guide · 14 December 2026*
 
-Each GQR manuscript is self-contained and independently citable.
-This page provides orientation and suggested entry points depending on interest.
+[Repository home](../README.md) · [Complete programme index](../Programme_Index.md) · [News and corrections](../GQR%5ENEWS.md)
 
----
+Start with the current work appropriate to your question rather than reading the historical sequence as a chain of proofs.
 
-## If you want a single overview
+## One overview
 
-Start here:
+[GQR90 / JPA1 — Reduced-representation Hamiltonian–network framework](https://doi.org/10.5281/zenodo.23392868) is the preferred introduction. Then read [GQR89](https://doi.org/10.5281/zenodo.22304666), [GQR91](https://doi.org/10.5281/zenodo.22666875) and [GQR86](https://doi.org/10.5281/zenodo.22707693) for exact transport, competing loss and bridge observability.
 
-- **Geometry, Impulse, and Directed Transport**  
-  (GQR progress summary essay around the GQR22 phase)  
-  Zenodo: https://doi.org/10.5281/zenodo.18131362
+## Reading routes
 
-This essay provides a mid-series integration of the framework, vocabulary,
-and design philosophy without requiring prior reading.
+| Interest | Suggested route | Qualification |
+|---|---|---|
+| Chemistry and molecular modelling | [GQR XII corrective v4](https://doi.org/10.5281/zenodo.25013053) → [GQR16](https://doi.org/10.5281/zenodo.23984591) → [GQR92](https://doi.org/10.5281/zenodo.23102000) | Geometry descriptors and reduced models; Fe–S historical ordering weakened |
+| Enzyme and biological machinery | [GQR19](https://doi.org/10.5281/zenodo.24114813) → [GQR94](https://doi.org/10.5281/zenodo.23327303) | Perspective and modelling; not a validated universal catalytic law |
+| PSII history | GQR VIII–X via the [index](../Programme_Index.md), read alongside [GQR14](https://doi.org/10.5281/zenodo.23341646) and [GQR15](https://doi.org/10.5281/zenodo.23342872) | GQR14 computational results withdrawn |
+| Materials and ordered transport | [GQR17](https://doi.org/10.5281/zenodo.23984062) → [GQR36](https://doi.org/10.5281/zenodo.18307968) → [GQR95](https://doi.org/10.5281/zenodo.24365802) | Explicit models and controls; no general materials prediction guarantee |
+| AFC and signal integrity | [GQR53](https://doi.org/10.5281/zenodo.18877774) → [GQR59](https://doi.org/10.5281/zenodo.19370496) → [GQR67](https://doi.org/10.5281/zenodo.19643941) → [GQR72](https://doi.org/10.5281/zenodo.19893503) | Recurrence, filtering and directional selection |
+| Quantum-channel mathematics | [OperA I v5](https://doi.org/10.5281/zenodo.25017358) → [OperA II v5](https://doi.org/10.5281/zenodo.25017575) → GQR51 via the index | Corrected distance and contraction statements; exact GQR51 corrective DOI pending |
+| Ladders and persistence | [GQR55](https://doi.org/10.5281/zenodo.18917526) → [GQR57](https://doi.org/10.5281/zenodo.19120331) → [GQR84](https://doi.org/10.5281/zenodo.20541218) → [GQR88 audit](https://doi.org/10.5281/zenodo.23306261) | Separate representation, dynamical persistence and extracted-mask topology |
+| Fusion boundary research | [GQR20 v2](https://doi.org/10.5281/zenodo.25199161) → [GQR21 v2](https://doi.org/10.5281/zenodo.25200277) → [GQR49 v3](https://doi.org/10.5281/zenodo.25197641) | Corrective theoretical perspectives; no validated reactor performance |
+| Immunology and adaptive systems | GC-arc → GQR32 → GQR35 → GQR36, via the [GC-arc index](../Programme_Index.md#gc-arc--germinal-centre--immune-governance-programme) | Programme lineage is not evidence of physical equivalence |
 
----
+## Historical reading
 
-## If you are a molecular modeller or computational chemist
+The earlier [Geometry, Impulse and Directed Transport essay](https://doi.org/10.5281/zenodo.18131362), GQR1 and the pre-GQR archive document the origin of the programme. They should be read alongside the corrections rather than as the latest statement of the framework. The [recorded DOI version history](../Programme_Index.md#recorded-doi-version-history) preserves the earlier record identities.
 
-Recommended starting points:
-
-- **GQR I** – Framework and formalism  
-  ChemRxiv: https://doi.org/10.26434/chemrxiv-2025-m7wxn-v5
-
-- **GQR VIII / IX** – Photosystem II and enzyme-scale applications  
-  ChemRxiv: https://doi.org/10.26434/chemrxiv-2025-tsbd2  
-  ChemRxiv: https://doi.org/10.26434/chemrxiv-2025-k7pld
-
-These papers establish how geometry-gated dynamics complements
-classical MD, QM/MM, and ab initio approaches in catalytic systems.
-
----
-
-## If you are interested in inverse design, transport, or materials
-
-Recommended starting points:
-
-- **GQR XXVI** – Quantum Geometry Engine for multi-centre systems  
-  Zenodo: https://doi.org/10.5281/zenodo.18134191
-
-- **GQR XXVII / XXVIII** – Directional coherence and noise-robust transport  
-  Zenodo: https://doi.org/10.5281/zenodo.18131691  
-  Zenodo: https://doi.org/10.5281/zenodo.18132052
-
-These works are most relevant for inverse design, constrained inference,
-and geometry-conditioned material behaviour.
-
----
+Use version-specific DOIs for citation. Access and publication status are distinct from mathematical correctness or experimental validation.
