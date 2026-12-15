@@ -16,7 +16,33 @@ Eight corrective publications dated 14 December are now recorded. The [full over
 
 **A new internal editorial safeguard:** a proposed Editorial Continuity Index (ECI), from +10 for unchanged identity to 0 for retraction and −10 for irrelevant replacement. The weighting emphasizes the research question (40%), substantive arguments (30%), approach (20%) and lineage (10%). The report discusses the earlier GQR14–19 displacement and recovery, gives provisional scores for the current corrective register, and defines a dual mathematical/editorial review with explicit author approval before further substantive upversions.
 
-This is offered for public critique and reuse, not as an externally validated metric. The scientific correction register currently contains 22 correction/reassessment entries and 44 grouped outstanding or bounded findings. These are not percentages of the programme repaired. The report does not imply independent peer review or confirm the unresolved historical simulations.
+### How far has the repair programme progressed since 24 November?
+
+| Milestone / status | GQR records | Count |
+| --- | --- | --- |
+| Corrections and reassessments already available before 24 November | 14, 15, 16, 17, 19, 88, 92 | 7 |
+| December corrective releases recorded in the 9 December news | 12, 47, 50 | 3 |
+| December supplementary mathematical audit (not a replacement manuscript) | 66 | 1 |
+| 14 December corrective editions, confirmed from author publication screenshots | 20, 21, 36, 49, 55, 73, 75, 76 | 8 |
+| Reported corrective release; public identity/affiliation to reconcile | 11 | 1 |
+| Original-paper reconstruction and numbering reconciliation open | 18 | 1 |
+| Corrective PDF located; exact publication DOI pending | 51 | 1 |
+| **Total correction/reassessment register** |  | **22** |
+
+The 22 entries are cumulative, not 22 completed manuscript repairs. The post-audit December campaign records 11 corrective editions and one supplementary audit; the seven earlier records predate the review.
+
+| Remaining primary action | Grouped entries | GQR records |
+| --- | --- | --- |
+| Specific correction-led manuscripts | 12 | 13 |
+| Source recovery and technical validation | 14 | 27 |
+| Interpretation and qualification | 11 | 23 |
+| Preserve, monitor or cross-reference | 6 | 9 |
+| Restricted / outside substantive review | 1 | 1 |
+| **Total** | **44** | **73** |
+
+The [manuscript-level workload](docs/overhaul-report.md#what-the-remaining-44-grouped-entries-actually-mean) identifies all 73 records. Thirteen are correction-led candidates, while the others need different treatments; some also have specific mathematical or provenance issues. GQR18 and GQR51 are tracked separately. The next direct mathematical repairs remain GQR82, GQR67 and GQR71.
+
+The internal review system is offered for public critique and reuse, not as an externally validated metric. These counts are not percentages of the programme repaired. The November review did not define a frozen individual-manuscript upversion denominator. The report does not imply independent peer review or confirm the unresolved historical simulations.
 
 [Read the overhaul report and proposed review procedure](docs/overhaul-report.md) · [Detailed scientific register](docs/audit-progress.md)
 

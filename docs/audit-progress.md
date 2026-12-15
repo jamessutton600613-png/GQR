@@ -14,6 +14,23 @@ Source: archived `GQR_Programme_Review_2026-11-24.zip`, specifically its README,
 
 The audit identified both positive, limited results and explicit defects. A corrective deposit can close a particular wording, equation or provenance problem without validating the broader physical claim. Conversely, a later paper may weaken an earlier interpretation without correcting the earlier deposited text. Treat these as distinct milestones.
 
+## Manuscript-level workload and progress since November
+
+The cumulative 22-entry correction/reassessment table below includes 7 earlier records that predate the 24 November review, 11 corrective editions and one supplementary audit recorded in December, and 3 records requiring publication or identity/reconstruction reconciliation. See the [dated progress breakdown](overhaul-report.md#progress-since-the-first-full-programme-review-of-24-november-2026).
+
+The 44 grouped findings in the outstanding register expand to 73 distinct GQR records. Their primary-action breakdown is:
+
+| Primary action | Grouped entries | Individual GQR records |
+| --- | --- | --- |
+| Specific correction-led manuscripts | 12 | 13 |
+| Source recovery and technical validation | 14 | 27 |
+| Interpretation and qualification | 11 | 23 |
+| Preserve, monitor or cross-reference | 6 | 9 |
+| Restricted / outside substantive review | 1 | 1 |
+| **Total** | **44** | **73** |
+
+The [full manuscript-level triage](overhaul-report.md#what-the-remaining-44-grouped-entries-actually-mean) identifies the actual article numbers. This is a planning classification rather than a new audit or a completion percentage. Some tasks overlap and may need only a targeted amendment or validation, not a complete upversion.
+
 ## Corrections, reconstructions and reassessments already located
 
 **14 December follow-up:** GQR36 v3 is now published. The corrective PDF, primary reproducibility ZIP and separate Claude benchmark ZIP are present in the author's publication screenshot. The repair preserves the forward endpoint while restoring trace preservation. Claude's script checks specified benchmark points from the printed equations, not the full sweep, Choi tests or model validity. See [v3](https://doi.org/10.5281/zenodo.25206211).

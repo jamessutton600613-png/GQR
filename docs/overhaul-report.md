@@ -23,6 +23,40 @@ The November programme audit examined 991 compiled manuscript pages in Acts III�
 
 Next specific mathematical repairs include GQR82/SM1 (matrix spectrum and damping regimes), GQR67/AFC7 (directional asymmetry bound) and GQR71 (ranking functions). Independent source recovery and physical validation remain separate work.
 
+### Progress since the first full programme review of 24 November 2026
+
+| Milestone / status | GQR records | Count |
+| --- | --- | --- |
+| Corrections and reassessments already available before 24 November | 14, 15, 16, 17, 19, 88, 92 | 7 |
+| December corrective releases recorded in the 9 December news | 12, 47, 50 | 3 |
+| December supplementary mathematical audit (not a replacement manuscript) | 66 | 1 |
+| 14 December corrective editions, confirmed from author publication screenshots | 20, 21, 36, 49, 55, 73, 75, 76 | 8 |
+| Reported corrective release; public identity/affiliation to reconcile | 11 | 1 |
+| Original-paper reconstruction and numbering reconciliation open | 18 | 1 |
+| Corrective PDF located; exact publication DOI pending | 51 | 1 |
+| **Total correction/reassessment register** |  | **22** |
+
+The 22 entries are a cumulative register, not 22 completed upversions. Seventeen record corrective, reconstructed or mathematical/numerical audit releases (including the supplementary GQR66 audit); GQR14 records withdrawal of its computational proof in a published critical edition; GQR92 is a separate prospective reassessment, not an upversion of GQR24 or GQR83. The three remaining entries are GQR11, 18 and 51. The earlier GQR14–17, 19, 88 and 92 records predate the November audit, and must not be credited as new repairs achieved after it.
+
+The December evidence records **11 corrective editions and one supplementary mathematical audit** after the November review, excluding GQR11's reported v3 until its identity is reconciled. Three of the editions and the supplementary audit are recorded in the 9 December news; the eight 14 December versions have author-supplied publication evidence. This is an internal status reconciliation, not an independent live registry verification of every deposit or attachment. A published repair can still leave historical calculations and downstream applications open.
+
+### What the remaining 44 grouped entries actually mean
+
+Expanding the article ranges in the scientific register gives **73 distinct GQR records**. The following primary-action classification is a planning judgment based on those 44 rows. Each record is counted once here; in practice, tasks may overlap.
+
+| Primary action category | Grouped rows | GQR records | Article numbers | Treatment |
+| --- | --- | --- | --- | --- |
+| Specific correction-led manuscripts | 12 | 13 | 23, 25, 26, 40–42, 48, 52, 67, 70, 71, 82, 85 | Targeted equation, argument, diagnostic or table correction; source work where necessary. |
+| Source recovery and technical validation | 14 | 27 | 8–9, 22, 24, 27–29, 37–39, 43–46, 54, 56–57, 59–62, 72, 77–80, 83 | Recover data, generators, figures and matched controls before deciding the editorial disposition. Some also have specific mathematical problems. |
+| Interpretation and qualification | 11 | 23 | 2–7, 10, 13, 30–34, 34A, 63–65, 68–69, 74, 81, 84, 94 | Clarify scope and assumptions; a supplementary note or linked correction may suffice. |
+| Preserve, monitor or cross-reference | 6 | 9 | 35, 53, 58, 86–87, 89–91, 95 | Retain bounded results, historical role or synthesis; independent scrutiny continues. |
+| Restricted / outside substantive review | 1 | 1 | 93 | Public metadata only; no inference about restricted content. |
+| **Total** | **44** | **73** |  | Distinct GQR records, including 34A; aliases such as AFC and SM are not counted twice. |
+
+The 13 correction-led records identify the present direct-repair queue among the 44 rows, **not** a claim that every other paper is error-free or that all 13 require wholesale reconstruction. In particular GQR61–62 also have a coordinate-scaling problem, but source reconciliation is their primary action; GQR22–24 and GQR85 have interdependent evidence problems. GQR18 and GQR51 are tracked separately in the cumulative 22-entry register. Historical-source recovery for already corrected articles, including GQR55 and GQR73, remains recorded in their individual entries.
+
+There is no defensible programme-wide percentage of manuscripts repaired yet: the November review did not establish a frozen list of individually required upversions, and the later register combines direct corrections, related reassessments, validation work and editorial qualifications. The useful measure is the number of recorded corrective releases, together with the explicit remaining manuscript-level action list. Future progress updates should track each article's disposition (targeted amendment, critical edition, companion, qualification, validation only or no amendment), preparation, author approval, publication and residual scientific questions. The ECI below provides a separate safeguard against unnecessary rewriting.
+
 ## 2. Why a second, editorial audit is needed
 
 The research programme has experienced two different kinds of failure: mathematical or evidential errors in an original manuscript, and editorial displacement during an attempted correction. Correct mathematics does not automatically make a revision faithful to the original article. An AI-assisted replacement can be technically sound but change the research question, remove a useful unresolved hypothesis, lose the historical evidence, or occupy the DOI family of a different work.
