@@ -13,19 +13,22 @@ This repository is a public research navigation and documentation hub. The DOI-l
 | [Programme Index](Programme_Index.md) | Complete numbered programme, current corrections, archival identities and recorded DOI version history |
 | [News and corrections](GQR%5ENEWS.md) | Chronological updates; newest corrections take precedence over historical announcements |
 | [Audit and upversion progress](docs/audit-progress.md) | November review findings, completed corrections, unresolved mathematical errors and publication priorities |
+| [Overhaul report and editorial continuity](docs/overhaul-report.md) | Repair summary, proposed ECI scoring, lessons from earlier replacements and internal review procedure |
 | [Reading guide](docs/entrypoints.md) | Suggested routes by scientific interest |
 | [Concepts](CONCEPTS.md) | Current conceptual vocabulary and limits of mechanical analogies |
 | [Methods](METHODS.md) | Modelling, controls and historical methodological development |
 | [Repository and archive guide](docs/repository-guide.md) | File roles, legacy snapshots and maintenance rules |
 | [GQE Studio](https://qge-transport-studio.refreshingchord16.chatgpt.site/) | Interactive research and educational demonstrations |
 
-## Audit progress at a glance — 14 December 2026
+## Audit progress at a glance — 15 December 2026
 
 **[Read the public scientific audit progress report](GQR%5ENEWS.md#14-december-2026--scientific-audit-progress-report-what-has-been-repaired-and-what-remains)** · [Detailed correction register](docs/audit-progress.md)
 
 Corrective editions and related reassessments are recorded for GQR12, 14–17, 19–21, 47, 49, 50, 66, 88 and 92. GQR11, 18 and 51 have remaining publication, identity or correction questions. Publication does not establish experimental validation; GQR92's negative result also requires corresponding amendments to earlier Fe–S papers.
 
 **Update:** [GQR36 v3](https://doi.org/10.5281/zenodo.25206211) and [GQR55 v3](https://doi.org/10.5281/zenodo.25208758) are now published. The former restores trace preservation; the latter withdraws the two-step quasienergy-splitting claim while retaining qualified ordering-dependent observables. Historical graphene simulations and ladder universality remain unverified. [GQR75 v2](https://doi.org/10.5281/zenodo.25215529) now repairs the closure-defect ranking and closed-loop integral; the paired [GQR76 v2](https://doi.org/10.5281/zenodo.25215934) is also published, distinguishing finite-time survival, accessibility and delayed response. Historical applications remain unverified. [GQR73 v4](https://doi.org/10.5281/zenodo.25216742) now corrects planar helicity and distinguishes reflection of the readout from symmetry breaking of the field. Its historical simulation lineage remains open. **Known unresolved mathematical defects** include GQR82 eigenvalues, GQR67 asymmetry bound and GQR71 ranking functions. Independent structural and collider source-provenance work also remains.
+
+The [overhaul report](docs/overhaul-report.md) introduces a separate Editorial Continuity Index (ECI) and authorial review procedure. A mathematical correction should retain the original research question where possible; a different article should not silently replace it. The initial scores are provisional internal editorial estimates, not scientific-quality or peer-review ratings.
 
 ## Current mathematical framework
 

@@ -1,8 +1,10 @@
 # Programme audit — correction and upversion progress
 
-**Status reconciliation: 14 December 2026**
+**Status reconciliation: 15 December 2026**
 
 [Programme Index](../Programme_Index.md) · [News and corrections](../GQR%5ENEWS.md) · [Reading guide](entrypoints.md) · [Public Studio review](https://qge-transport-studio.refreshingchord16.chatgpt.site/review)
+
+**Companion editorial review:** the [overhaul report](overhaul-report.md) summarizes the eight December repairs and proposes the Editorial Continuity Index (ECI) to track preservation of the original research question and programme identity. ECI estimates do not alter scientific dispositions in this register.
 
 ## Basis and purpose
 

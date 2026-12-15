@@ -2,6 +2,26 @@
 
 [Programme Index](Programme_Index.md) · [Repository home](README.md) · [GQE Studio](https://qge-transport-studio.refreshingchord16.chatgpt.site/)
 
+## 15 December 2026 — Programme overhaul report: mathematical repair and editorial self-monitoring
+
+Eight corrective publications dated 14 December are now recorded. The [full overhaul report](docs/overhaul-report.md) begins with a compact repair table and records the provisional editorial character of each revision.
+
+| Articles | Repair summary |
+| --- | --- |
+| GQR20, 21, 49 | Distinguish geometry, dynamics, monitoring and empirical boundary risk from unsupported universal stability claims. |
+| GQR36 | Trace-preserving dephasing repair retains the original selected transport endpoint. |
+| GQR55 | Two-step quasienergy splitting withdrawn; ordering-dependent observable responses and folded-branch controls retained. |
+| GQR73 | Invalid planar helicity replaced by explicitly distinguished circulation, reflection and readout diagnostics. |
+| GQR75–76 | Conditional closure ranking, valid input–response hysteresis and explicit finite-time survival models. |
+
+**A new internal editorial safeguard:** a proposed Editorial Continuity Index (ECI), from +10 for unchanged identity to 0 for retraction and −10 for irrelevant replacement. The weighting emphasizes the research question (40%), substantive arguments (30%), approach (20%) and lineage (10%). The report discusses the earlier GQR14–19 displacement and recovery, gives provisional scores for the current corrective register, and defines a dual mathematical/editorial review with explicit author approval before further substantive upversions.
+
+This is offered for public critique and reuse, not as an externally validated metric. The scientific correction register currently contains 22 correction/reassessment entries and 44 grouped outstanding or bounded findings. These are not percentages of the programme repaired. The report does not imply independent peer review or confirm the unresolved historical simulations.
+
+[Read the overhaul report and proposed review procedure](docs/overhaul-report.md) · [Detailed scientific register](docs/audit-progress.md)
+
+---
+
 ## 15 December 2026 — GQR73 corrective edition published
 
 [GQR73 v4](https://doi.org/10.5281/zenodo.25216742) is published in its original DOI family (Zenodo publication date 14 December). The literal current helicity is identically zero for the stated planar current without out-of-plane variation. The corrected paper distinguishes signed curl, circulation, weighted readout and genuine three-dimensional helicity. Its manufactured-field control shows that opposite signed measurements and equal-mixture cancellation can arise from reflected masks on the same reflection-symmetric current, without physical chirality or nonlinear interaction. Separate AI-assisted checks reproduced the stated examples, and the historical main and supplementary manuscript roles have been reconciled. The historical numerical outputs and their physical interpretation remain unverified; the complete deposited attachment list was not visible in the screenshot. This is a mathematical correction, not independent expert peer review or validation of microscopic spin-selective transport.
