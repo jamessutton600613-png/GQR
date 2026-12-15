@@ -2,6 +2,12 @@
 
 [Programme Index](Programme_Index.md) · [Repository home](README.md) · [GQE Studio](https://qge-transport-studio.refreshingchord16.chatgpt.site/)
 
+## 15 December 2026 — GQR82 / SM1 integrated correction
+
+GQR82 / SM1 — The Quantum Shield Parameter: Operational Transport Crossovers and Geometric Hypotheses. The integrated article and SI retain the September exact residence-time law and dephasing optimum, compare explicitly with Schijven–Mülken (2012), distinguish classical-equivalent yield from oscillatory coherence, and withdraw the universal Shield threshold, unsupported H/D/T series and historical 8F4I evidence. SU(2) and molecular geometry remain hypotheses. Claude Part 5 assessed the integrated edition at 9.5/10; the four principal local files match its MD5 reference values. This is AI-assisted mathematical/editorial verification, not independent expert peer review or experimental validation. The author reported depositing v5 on 15 December; [Reported integrated v5 record](https://zenodo.org/records/25234177) and [All versions](https://doi.org/10.5281/zenodo.20541042). The version label, publication status and deposited file checksums have not been independently verified against the live Zenodo record.
+
+The five-file edition supersedes the companion-only proposal. GQR82's specific mathematical repair is no longer in the direct repair queue; GQR67 and GQR71 remain next. The historical workload figures below describe the pre-GQR82 baseline.
+
 ## 15 December 2026 — Programme overhaul report: mathematical repair and editorial self-monitoring
 
 Eight corrective publications dated 14 December are now recorded. The [full overhaul report](docs/overhaul-report.md) begins with a compact repair table and records the provisional editorial character of each revision.

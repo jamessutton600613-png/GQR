@@ -4,6 +4,12 @@
 
 [Programme Index](../Programme_Index.md) · [Scientific correction register](audit-progress.md) · [News](../GQR%5ENEWS.md) · [Repository guide](repository-guide.md)
 
+## 15 December update — GQR82 integrated edition
+
+GQR82 / SM1 — The Quantum Shield Parameter: Operational Transport Crossovers and Geometric Hypotheses. The integrated article and SI retain the September exact residence-time law and dephasing optimum, compare explicitly with Schijven–Mülken (2012), distinguish classical-equivalent yield from oscillatory coherence, and withdraw the universal Shield threshold, unsupported H/D/T series and historical 8F4I evidence. SU(2) and molecular geometry remain hypotheses. Claude Part 5 assessed the integrated edition at 9.5/10; the four principal local files match its MD5 reference values. This is AI-assisted mathematical/editorial verification, not independent expert peer review or experimental validation. The author reported depositing v5 on 15 December; [Reported integrated v5 record](https://zenodo.org/records/25234177) and [All versions](https://doi.org/10.5281/zenodo.20541042). The version label, publication status and deposited file checksums have not been independently verified against the live Zenodo record.
+
+The original 14 December repair table and ECI mean below are preserved as dated baseline statistics. GQR82 adds one completed integrated mathematical correction and one author-reported v5 deposit (live verification pending). Twelve of the original thirteen correction-led records remain in the direct repair queue. Claude's 9.5/10 review is not an ECI measurement.
+
 ## 1. Audit overhaul: repairs at a glance
 
 The November programme audit examined 991 compiled manuscript pages in Acts III–VI, together with earlier reconstructions, later work and selected Studio calculations. The 14 December corrective-publication campaign addressed eight articles. Their dates and version-specific DOI links are recorded in the Programme Index; the GQR73 publication screenshot was received after midnight on 15 December, but the record gives 14 December as its publication date.
@@ -21,7 +27,7 @@ The November programme audit examined 991 compiled manuscript pages in Acts III�
 
 **Progress snapshot:** 22 correction/reconstruction/reassessment entries and 44 grouped outstanding or bounded findings in the [scientific correction register](audit-progress.md). These are register entries, not 66 independent errors, a completion percentage or an assessment of the entire programme's scientific validity. The register includes partial checks, historical withdrawals, distinct reassessments and pending publication questions. The repository overhaul also restored the canonical Markdown index, synchronized the JSON index, rebuilt the front page and reading routes, and labeled historical methods and kernel documentation without deleting the underlying research history.
 
-Next specific mathematical repairs include GQR82/SM1 (matrix spectrum and damping regimes), GQR67/AFC7 (directional asymmetry bound) and GQR71 (ranking functions). Independent source recovery and physical validation remain separate work.
+At the original baseline, the next specific repairs were GQR82/SM1 (matrix spectrum and damping regimes), GQR67/AFC7 (directional asymmetry bound) and GQR71 (ranking functions). The GQR82 integrated correction is now complete; GQR67 and GQR71 remain open. Independent source recovery and physical validation remain separate work.
 
 ### Progress since the first full programme review of 24 November 2026
 
