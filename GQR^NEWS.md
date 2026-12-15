@@ -2,6 +2,12 @@
 
 [Programme Index](Programme_Index.md) · [Repository home](README.md) · [GQE Studio](https://qge-transport-studio.refreshingchord16.chatgpt.site/)
 
+## 15 December 2026 — GQR73 corrective edition published
+
+[GQR73 v4](https://doi.org/10.5281/zenodo.25216742) is published in its original DOI family (Zenodo publication date 14 December). The literal current helicity is identically zero for the stated planar current without out-of-plane variation. The corrected paper distinguishes signed curl, circulation, weighted readout and genuine three-dimensional helicity. Its manufactured-field control shows that opposite signed measurements and equal-mixture cancellation can arise from reflected masks on the same reflection-symmetric current, without physical chirality or nonlinear interaction. Separate AI-assisted checks reproduced the stated examples, and the historical main and supplementary manuscript roles have been reconciled. The historical numerical outputs and their physical interpretation remain unverified; the complete deposited attachment list was not visible in the screenshot. This is a mathematical correction, not independent expert peer review or validation of microscopic spin-selective transport.
+
+---
+
 ## 14 December 2026 — GQR76 corrective edition published
 
 [GQR76 v2](https://doi.org/10.5281/zenodo.25215934) completes the paired GQR75–76 mathematical reconstruction. The revised finite-state example separates access, delayed hazard response and survival through explicit probability accounting. The stated common-hazard model permits finite-window survival differences at equal input dose; the memory contributions coincide after full relaxation. A separate AI-assisted site-dependent loss control illustrates the limitation of the common-hazard factorisation. The original May application simulations remain unverified. Publication is confirmed by the author's screenshot; its full public attachment list has not been rechecked. The reconstruction is a bounded mathematical model, not evidence of a universal persistence mechanism or independent expert peer review.
@@ -43,6 +49,7 @@ This report brings those findings together with the subsequent corrective public
 | [GQR20 v2](https://doi.org/10.5281/zenodo.25199161) and [GQR21 v2](https://doi.org/10.5281/zenodo.25200277) | Fusion-waveguide and smart-wall concepts narrowed to explicit questions about dynamics, monitoring and uncertainty. Unsupported stability and reactor-performance claims withdrawn. Both deposited 14 December. |
 | [GQR36 v3](https://doi.org/10.5281/zenodo.25206211) | Full-space GKSL generator repaired; selected endpoint survives. Original notebook lineage remains to be checked. |
 | [GQR55 v3](https://doi.org/10.5281/zenodo.25208758) | Two-step quasienergy splitting withdrawn; observable contrasts and spectral equivalence distinguished. Original graphene simulations remain to be checked. |
+| [GQR73 v4](https://doi.org/10.5281/zenodo.25216742) | Invalid planar helicity interpretation withdrawn; reflection and readout distinguished. Historical simulation lineage remains open. |
 | [GQR75 v2](https://doi.org/10.5281/zenodo.25215529) | Closure-defect ranking restricted to stated support conditions; hysteresis observable repaired; historical applications remain unverified. |
 | [GQR76 v2](https://doi.org/10.5281/zenodo.25215934) | Inherited errors repaired; explicit survival and delayed-response model; common-hazard limits identified. Historical applications remain unverified. |
 | [GQR47 / OperA I](https://doi.org/10.5281/zenodo.25017358) and [GQR50 / OperA II](https://doi.org/10.5281/zenodo.25017575) | Corrective v5 editions address the matched-comparator minimizer, restricted versus full product-channel distance, convex relaxation and the universal contraction claim. |
@@ -67,7 +74,6 @@ These findings are priorities because they concern the equations or deductions t
 
 | Article | Problem identified by the audit | Required repair |
 | --- | --- | --- |
-| GQR73 | The literal helicity observable vanishes for the stated planar current. | Define an appropriate handedness observable and repeat mirror and drive-reversal controls. |
 | GQR82 / SM1 | The displayed matrix and stated eigenvalues disagree; damping labels conflict. | Correct the spectrum and regimes before using the proposed threshold. |
 | GQR67 / AFC7 | The absolute directional difference cannot stay nonzero when the mean absolute return vanishes under the printed definitions. | Correct the bound and distinguish absolute from relative asymmetry. |
 | GQR71 | Additive and exponential ranking scores can select different candidates. | Fix the scoring rule and its mathematical assumptions before testing independent ordinates. |
@@ -86,9 +92,9 @@ These findings are priorities because they concern the equations or deductions t
 
 ### Progress, priorities and invitation to scrutiny
 
-The next correction campaign will focus first on finite mathematical defects, particularly GQR73, GQR82, GQR67 and GQR71 (GQR36, GQR55 and GQR75–76 corrected and published), in parallel with the remaining version and source-provenance checks. The exact/control spine — GQR86 and GQR89–91 — remains the preferred basis for the current Hamiltonian–network framework, within its stated assumptions. It is not necessary to defend an earlier claim simply because a later model is useful.
+The next correction campaign will focus first on finite mathematical defects, particularly GQR82, GQR67 and GQR71 (GQR36, GQR55, GQR73 and GQR75–76 corrected and published), in parallel with the remaining version and source-provenance checks. The exact/control spine — GQR86 and GQR89–91 — remains the preferred basis for the current Hamiltonian–network framework, within its stated assumptions. It is not necessary to defend an earlier claim simply because a later model is useful.
 
-The [full register](docs/audit-progress.md) contains 21 entries recording located corrections, reconstructions or reassessments and 45 grouped entries recording outstanding or bounded findings. These are **not** counts of individually resolved errors or a percentage of the programme scientifically validated. Some groups overlap, and some corrections address only one part of an article.
+The [full register](docs/audit-progress.md) contains 22 entries recording located corrections, reconstructions or reassessments and 44 grouped entries recording outstanding or bounded findings. These are **not** counts of individually resolved errors or a percentage of the programme scientifically validated. Some groups overlap, and some corrections address only one part of an article.
 
 Readers and researchers are invited to scrutinize the original equations, corrected derivations, numerical controls and source provenance, and to report remaining errors via [GitHub Issues](https://github.com/jamessutton600613-png/GQR/issues). Please identify the GQR number, manuscript version, equation or figure and, where possible, a reproducible counterexample.
 
